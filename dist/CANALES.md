@@ -1,19 +1,19 @@
 # 📺 Canales disponibles
 
-**Total:** 728 canales en 28 categorías  
-**Actualizado:** 2026-11-29 05:35 UTC  
+**Total:** 738 canales en 28 categorías  
+**Actualizado:** 2026-11-29 15:01 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 101 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 27 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 🇩🇴 República Dominicana | 104 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🌎 Hispanos | 28 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 33 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 11 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
-| 🧒 Infantil | 12 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
+| 🧒 Infantil | 13 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
 | ✝️ Cristianos | 23 | [`cristianos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/cristianos.m3u) |
 | 📈 Trading y Finanzas | 8 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
 | 🇦🇷 Argentina | 17 | [`argentina.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/argentina.m3u) |
@@ -27,19 +27,19 @@
 | 🇸🇻 El Salvador | 2 | [`el-salvador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/el-salvador.m3u) |
 | 🇪🇸 España | 12 | [`espana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/espana.m3u) |
 | 🇺🇸 Estados Unidos | 159 | [`estados-unidos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/estados-unidos.m3u) |
-| 🇬🇹 Guatemala | 13 | [`guatemala.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/guatemala.m3u) |
+| 🇬🇹 Guatemala | 14 | [`guatemala.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/guatemala.m3u) |
 | 🇭🇳 Honduras | 6 | [`honduras.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/honduras.m3u) |
 | 🇯🇵 Japón | 2 | [`japon.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/japon.m3u) |
 | 🇲🇽 México | 14 | [`mexico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/mexico.m3u) |
 | 🇵🇦 Panamá | 2 | [`panama.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/panama.m3u) |
 | 🇵🇪 Perú | 5 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
-| 🇻🇪 Venezuela | 7 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 193 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 🇻🇪 Venezuela | 10 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
+| 📺 Otros | 194 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (101 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (104 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -142,10 +142,13 @@
 - El Puerto TV
 - Tvh
 - 008
+- Adoram
+- Vallenuevo TV
+- Cibaena TV
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (27 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (28 canales)</summary>
 
 - CNN en Español
 - Euronews
@@ -174,6 +177,7 @@
 - Mastalk
 - Mega. TV
 - Las Estrellas
+- Lasestrellas
 
 </details>
 
@@ -265,7 +269,7 @@
 
 </details>
 
-<details><summary><b>🧒 Infantil</b> (12 canales)</summary>
+<details><summary><b>🧒 Infantil</b> (13 canales)</summary>
 
 - Bpskids
 - Extrema Kids
@@ -279,6 +283,7 @@
 - Zoomoo
 - Toongoodles 2
 - Knowledge
+- Cbc Kids
 
 </details>
 
@@ -613,7 +618,7 @@
 
 </details>
 
-<details><summary><b>🇬🇹 Guatemala</b> (13 canales)</summary>
+<details><summary><b>🇬🇹 Guatemala</b> (14 canales)</summary>
 
 - Canalantigua
 - Canal 27
@@ -628,6 +633,7 @@
 - Mastvdigital
 - Imagentvgt
 - Sastv
+- Amigos TV
 
 </details>
 
@@ -697,7 +703,7 @@
 
 </details>
 
-<details><summary><b>🇻🇪 Venezuela</b> (7 canales)</summary>
+<details><summary><b>🇻🇪 Venezuela</b> (10 canales)</summary>
 
 - VTV
 - Promar TV
@@ -706,10 +712,13 @@
 - Venevision
 - Tlt
 - 21 Tachira
+- Bta
+- Catatumbo TV
+- Vepaco TV
 
 </details>
 
-<details><summary><b>📺 Otros</b> (193 canales)</summary>
+<details><summary><b>📺 Otros</b> (194 canales)</summary>
 
 - Aion
 - TVE
@@ -739,6 +748,7 @@
 - 545 | Rede Mundo TV
 - 544 | TV Aracati
 - 556 | TV Reconcavo
+- CBC Heartland
 - Agrotendencia
 - Lxhome
 - Cocinafamiliar

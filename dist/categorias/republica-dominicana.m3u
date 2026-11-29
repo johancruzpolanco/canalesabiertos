@@ -302,3 +302,12 @@ https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="008" tvg-chno="105" tvg-logo="https://tvabierta.net/008.png" group-title="🇩🇴 República Dominicana",008
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/008.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Adoram" tvg-chno="106" tvg-logo="https://tvabierta.net/adoramtv.png" group-title="🇩🇴 República Dominicana",Adoram
+#EXTGRP:🇩🇴 República Dominicana
+https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vallenuevo TV" tvg-chno="107" tvg-logo="https://tvabierta.net/vallenuevotv.png" group-title="🇩🇴 República Dominicana",Vallenuevo TV
+#EXTGRP:🇩🇴 República Dominicana
+https://vtm1.msinteractiva.com/vallenuevotv/vallenuevotv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cibaena TV" tvg-chno="108" tvg-logo="https://tvabierta.net/cibaenatv.png" group-title="🇩🇴 República Dominicana",Cibaena TV
+#EXTGRP:🇩🇴 República Dominicana
+https://streamunoapp.com:3958/live/cibaenatvlive.m3u8

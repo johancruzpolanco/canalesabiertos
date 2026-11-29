@@ -1,21 +1,21 @@
 # 📺 Canales disponibles
 
-**Total:** 739 canales en 28 categorías  
-**Actualizado:** 2026-11-28 23:20 UTC  
+**Total:** 728 canales en 28 categorías  
+**Actualizado:** 2026-11-29 05:35 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 108 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 28 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 🇩🇴 República Dominicana | 101 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🌎 Hispanos | 27 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 33 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 11 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
 | 🧒 Infantil | 12 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
 | ✝️ Cristianos | 23 | [`cristianos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/cristianos.m3u) |
-| 📈 Trading y Finanzas | 9 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
+| 📈 Trading y Finanzas | 8 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
 | 🇦🇷 Argentina | 17 | [`argentina.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/argentina.m3u) |
 | 🇦🇼 Aruba | 2 | [`aruba.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/aruba.m3u) |
 | 🇧🇴 Bolivia | 4 | [`bolivia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/bolivia.m3u) |
@@ -23,7 +23,7 @@
 | 🇨🇱 Chile | 13 | [`chile.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/chile.m3u) |
 | 🇨🇴 Colombia | 13 | [`colombia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/colombia.m3u) |
 | 🇨🇷 Costa Rica | 4 | [`costa-rica.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/costa-rica.m3u) |
-| 🇪🇨 Ecuador | 8 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
+| 🇪🇨 Ecuador | 7 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
 | 🇸🇻 El Salvador | 2 | [`el-salvador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/el-salvador.m3u) |
 | 🇪🇸 España | 12 | [`espana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/espana.m3u) |
 | 🇺🇸 Estados Unidos | 159 | [`estados-unidos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/estados-unidos.m3u) |
@@ -35,11 +35,11 @@
 | 🇵🇪 Perú | 5 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
 | 🇻🇪 Venezuela | 7 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 194 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 📺 Otros | 193 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (108 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (101 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -61,24 +61,19 @@
 - Cielo TV
 - Antena 21
 - Multivisión
-- Telefuturo
 - Bellavisión
-- Luna TV
 - Makaoradio
 - RNN
 - En Televisión
 - Teleuniverso
-- El Nuevo Diario
 - Cotubanama TV
 - Ahora TV
 - Supercanal
-- Telemetro
 - Telecibao
 - El Seis
 - CDN Deportes
 - CDN 37
 - Acentotva
-- Coral
 - Ctt 49
 - Bajo Techo TV
 - Punta Cana TV
@@ -86,8 +81,8 @@
 - Zol
 - Rumba
 - Super7
+- Telemetro
 - Telenord 10
-- Telenord 12
 - Telenord 8
 - Teleimpacto
 - Santacruz TV
@@ -121,8 +116,6 @@
 - TV Plata
 - TV Quisqueya
 - Ametv
-- La Tora
-- Chinola TV
 - Alegretvrd
 - Palmar TV
 - Hilandofino
@@ -152,7 +145,7 @@
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (28 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (27 canales)</summary>
 
 - CNN en Español
 - Euronews
@@ -181,7 +174,6 @@
 - Mastalk
 - Mega. TV
 - Las Estrellas
-- Cvi
 
 </details>
 
@@ -318,13 +310,12 @@
 
 </details>
 
-<details><summary><b>📈 Trading y Finanzas</b> (9 canales)</summary>
+<details><summary><b>📈 Trading y Finanzas</b> (8 canales)</summary>
 
 - Bloomberg
 - Cnbc
 - B
 - Bloomberg Yt
-- Bbcnews
 - Negocios
 - Finance.yahoo
 - Foxbusiness
@@ -422,13 +413,12 @@
 
 </details>
 
-<details><summary><b>🇪🇨 Ecuador</b> (8 canales)</summary>
+<details><summary><b>🇪🇨 Ecuador</b> (7 canales)</summary>
 
 - Teleamazonas
 - Ecuador TV
 - Ecuadortv 2
 - Gamavisión
-- Gamavisión 2
 - Ecuavisa 2
 - Ecuavisa 1
 - Bacan Te Veo
@@ -719,7 +709,7 @@
 
 </details>
 
-<details><summary><b>📺 Otros</b> (194 canales)</summary>
+<details><summary><b>📺 Otros</b> (193 canales)</summary>
 
 - Aion
 - TVE
@@ -754,7 +744,6 @@
 - Cocinafamiliar
 - Wild TV Network
 - Nicanal 10
-- Vivanicaragua
 - Perfect Game TV
 - Just For Laughs
 - Just For Laughs Gags

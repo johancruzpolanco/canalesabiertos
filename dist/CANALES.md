@@ -1,14 +1,14 @@
 # 📺 Canales disponibles
 
-**Total:** 738 canales en 28 categorías  
-**Actualizado:** 2026-11-29 15:01 UTC  
+**Total:** 739 canales en 28 categorías  
+**Actualizado:** 2026-11-29 23:41 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 104 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 105 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 28 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 33 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
@@ -39,7 +39,7 @@
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (104 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (105 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -73,7 +73,8 @@
 - El Seis
 - CDN Deportes
 - CDN 37
-- Acentotva
+- Acento TV
+- Coral
 - Ctt 49
 - Bajo Techo TV
 - Punta Cana TV

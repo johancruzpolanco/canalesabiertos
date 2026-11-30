@@ -1,17 +1,17 @@
 # 📺 Canales disponibles
 
-**Total:** 739 canales en 28 categorías  
-**Actualizado:** 2026-11-29 23:41 UTC  
+**Total:** 742 canales en 28 categorías  
+**Actualizado:** 2026-11-30 06:08 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 105 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 28 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 🇩🇴 República Dominicana | 106 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
-| ⚽ Deportes | 33 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
+| ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 11 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
 | 🧒 Infantil | 13 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
 | ✝️ Cristianos | 23 | [`cristianos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/cristianos.m3u) |
@@ -39,7 +39,7 @@
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (105 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (106 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -146,15 +146,17 @@
 - Adoram
 - Vallenuevo TV
 - Cibaena TV
+- TV 3
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (28 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (29 canales)</summary>
 
 - CNN en Español
 - Euronews
 - Bethel TV
 - EWTN
+- Hope
 - Kanald
 - T 31
 - Ntn 24
@@ -216,10 +218,11 @@
 
 </details>
 
-<details><summary><b>⚽ Deportes</b> (33 canales)</summary>
+<details><summary><b>⚽ Deportes</b> (34 canales)</summary>
 
 - Nica 4
 - Wapa
+- Baseballahora
 - Mlb Playback
 - Red Bull TV
 - MPATV

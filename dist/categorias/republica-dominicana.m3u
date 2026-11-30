@@ -4,7 +4,7 @@
 https://hls.tvabierta.net/hls/misioneltv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RTVD" tvg-chno="4" tvg-logo="https://tvabierta.net/004.png" group-title="🇩🇴 República Dominicana",RTVD
 #EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/004.m3u8
+https://ca.tvabierta.net/004.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemicro" tvg-chno="5" tvg-logo="https://tvabierta.net/005.png" group-title="🇩🇴 República Dominicana",Telemicro
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/005.m3u8
@@ -314,3 +314,6 @@ https://vtm1.msinteractiva.com/vallenuevotv/vallenuevotv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cibaena TV" tvg-chno="109" tvg-logo="https://tvabierta.net/cibaenatv.png" group-title="🇩🇴 República Dominicana",Cibaena TV
 #EXTGRP:🇩🇴 República Dominicana
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV 3" tvg-chno="110" tvg-logo="https://tvabierta.net/televiaducto.png" group-title="🇩🇴 República Dominicana",TV 3
+#EXTGRP:🇩🇴 República Dominicana
+https://hls.tvabierta.net/hls/tv3.m3u8

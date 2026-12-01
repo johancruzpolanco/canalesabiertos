@@ -1,14 +1,14 @@
 # 📺 Canales disponibles
 
-**Total:** 742 canales en 28 categorías  
-**Actualizado:** 2026-11-30 06:08 UTC  
+**Total:** 739 canales en 28 categorías  
+**Actualizado:** 2026-12-01 01:00 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 106 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 105 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
@@ -35,11 +35,11 @@
 | 🇵🇪 Perú | 5 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
 | 🇻🇪 Venezuela | 10 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 194 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 📺 Otros | 192 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (106 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (105 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -54,7 +54,6 @@
 - Telecentro
 - 14 TV
 - Digital 15
-- Carivisión
 - TV Luz
 - Xtremo Channel
 - Canal 19
@@ -722,7 +721,7 @@
 
 </details>
 
-<details><summary><b>📺 Otros</b> (194 canales)</summary>
+<details><summary><b>📺 Otros</b> (192 canales)</summary>
 
 - Aion
 - TVE
@@ -855,7 +854,6 @@
 - Action Hollywood Movies
 - Docsville
 - Popular Science
-- Surfer
 - Azteca Internacional
 - Mysteria
 - Magellan TV Now
@@ -916,7 +914,6 @@
 - 979 SOL MÚSICA
 - Mayimbe TV
 - Teleritmo
-- TV Exitos
 - Bandamax
 
 </details>

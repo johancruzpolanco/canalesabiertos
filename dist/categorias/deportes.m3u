@@ -43,7 +43,7 @@ https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 https://dr4jwhk0sty71.cloudfront.net/scheduler/scheduleMaster/444.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Televen" tvg-chno="240" tvg-logo="https://tvabierta.net/televen.png" group-title="⚽ Deportes",Televen
 #EXTGRP:⚽ Deportes
-https://ca.tvabierta.net/televen.m3u8
+https://hls.tvabierta.net/hls/televen.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bein" tvg-chno="241" tvg-logo="https://tvabierta.net/bein.png" group-title="⚽ Deportes",Bein
 #EXTGRP:⚽ Deportes
 https://bein-esp-xumo.amagi.tv/playlist.m3u8

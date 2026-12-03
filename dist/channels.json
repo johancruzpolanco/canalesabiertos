@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-02 01:10 UTC",
+  "generado": "2026-12-03 06:12 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 742,
-  "hash": "83a2c82e88f22969c9cd239de84bb23593cdc9c3cab61e395884698b35d1bd00",
+  "hash": "13c9aee2b4397602cdeeba22a6fecf4b03256d2e00019dde8dc06dea55c73d41",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -243,14 +243,14 @@
       "slug": "teleantillas"
     },
     {
-      "id": "telesistema-665b3bf5",
+      "id": "telesistema-c106d9b9",
       "numero": 11,
       "nombre": "Telesistema",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/011.png",
-      "url": "https://ca.tvabierta.net/011.m3u8",
+      "url": "https://hls.tvabierta.net/hls/011.m3u8",
       "tvg_id": "",
       "slug": "telesistema"
     },
@@ -459,14 +459,14 @@
       "slug": "ahora-tv"
     },
     {
-      "id": "supercanal-a2f8aa0f",
+      "id": "supercanal-b20dd53f",
       "numero": 29,
       "nombre": "Supercanal",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/supercanal.png",
-      "url": "https://ca.tvabierta.net/033.m3u8",
+      "url": "https://hls.tvabierta.net/hls/033.m3u8",
       "tvg_id": "",
       "slug": "supercanal"
     },
@@ -1503,26 +1503,26 @@
       "slug": "ntn-24"
     },
     {
-      "id": "telemundo-pr-027e50e9",
+      "id": "telemundo-pr-6483c3ec",
       "numero": 301,
       "nombre": "Telemundo PR",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/tpr.png",
-      "url": "https://ca.tvabierta.net/tpr.m3u8",
+      "url": "https://hls.tvabierta.net/hls/tpr.m3u8",
       "tvg_id": "",
       "slug": "telemundo-pr"
     },
     {
-      "id": "telemundo-noreste-ef28d553",
+      "id": "telemundo-noreste-b8ed400e",
       "numero": 302,
       "nombre": "Telemundo Noreste",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/t.png",
-      "url": "https://ca.tvabierta.net/telemundonordeste.m3u8",
+      "url": "https://hls.tvabierta.net/hls/telemundonordeste.m3u8",
       "tvg_id": "",
       "slug": "telemundo-noreste"
     },
@@ -1743,26 +1743,26 @@
       "slug": "las-estrellas"
     },
     {
-      "id": "lasestrellas-8ed9a749",
+      "id": "lasestrellas-b9622470",
       "numero": 321,
       "nombre": "Lasestrellas",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/lasestrellas.png",
-      "url": "https://ca.tvabierta.net/lasestrellas.m3u8",
+      "url": "https://hls.tvabierta.net/hls/lasestrellas.m3u8",
       "tvg_id": "",
       "slug": "lasestrellas"
     },
     {
-      "id": "abcnews-34ef8468",
+      "id": "abcnews-d1e2da1e",
       "numero": 517,
       "nombre": "Abcnews",
       "categoria": "📰 Noticias",
       "categoria_codigo": "NEWS",
       "categoria_orden": 30,
       "logo": "https://tvabierta.net/abcnews.png",
-      "url": "https://ca.tvabierta.net/abcnews.m3u8",
+      "url": "https://hls.tvabierta.net/hls/abcnews.m3u8",
       "tvg_id": "",
       "slug": "abcnews"
     },
@@ -2271,14 +2271,14 @@
       "slug": "surfing"
     },
     {
-      "id": "televen-608cab0f",
+      "id": "televen-e0c0474e",
       "numero": 240,
       "nombre": "Televen",
       "categoria": "⚽ Deportes",
       "categoria_codigo": "DEPORTES",
       "categoria_orden": 40,
       "logo": "https://tvabierta.net/televen.png",
-      "url": "https://ca.tvabierta.net/televen.m3u8",
+      "url": "https://hls.tvabierta.net/hls/televen.m3u8",
       "tvg_id": "",
       "slug": "televen"
     },
@@ -2787,14 +2787,14 @@
       "slug": "knowledge"
     },
     {
-      "id": "cbc-kids-60ce2589",
+      "id": "cbc-kids-1b58387e",
       "numero": 343,
       "nombre": "Cbc Kids",
       "categoria": "🧒 Infantil",
       "categoria_codigo": "KIDS",
       "categoria_orden": 60,
       "logo": "https://tvabierta.net/cbckids.png",
-      "url": "https://ca.tvabierta.net/cbckids.m3u8",
+      "url": "https://hls.tvabierta.net/hls/cbckids.m3u8",
       "tvg_id": "",
       "slug": "cbc-kids"
     },
@@ -3843,14 +3843,14 @@
       "slug": "canal-8"
     },
     {
-      "id": "teleamazonas-66005133",
+      "id": "teleamazonas-f6ae301a",
       "numero": 260,
       "nombre": "Teleamazonas",
       "categoria": "🇪🇨 Ecuador",
       "categoria_codigo": "EC",
       "categoria_orden": 117,
       "logo": "https://tvabierta.net/teleamazonas.png",
-      "url": "https://ca.tvabierta.net/teleamazonas.m3u8",
+      "url": "https://hls.tvabierta.net/hls/teleamazonas.m3u8",
       "tvg_id": "",
       "slug": "teleamazonas"
     },
@@ -3879,14 +3879,14 @@
       "slug": "ecuadortv-2"
     },
     {
-      "id": "gamavision-1f667b07",
+      "id": "gamavision-07cef42d",
       "numero": 263,
       "nombre": "Gamavisión",
       "categoria": "🇪🇨 Ecuador",
       "categoria_codigo": "EC",
       "categoria_orden": 117,
       "logo": "https://tvabierta.net/gamavision.png",
-      "url": "https://ca.tvabierta.net/gamavision.m3u8",
+      "url": "https://hls.tvabierta.net/hls/gamavision.m3u8",
       "tvg_id": "",
       "slug": "gamavision"
     },
@@ -6375,14 +6375,14 @@
       "slug": "adn-40"
     },
     {
-      "id": "6-monterrey-d13e7eb9",
+      "id": "6-monterrey-3fe164ee",
       "numero": 512,
       "nombre": "6 Monterrey",
       "categoria": "🇲🇽 México",
       "categoria_codigo": "MX",
       "categoria_orden": 124,
       "logo": "https://tvabierta.net/canal6.png",
-      "url": "https://ca.tvabierta.net/6monterrey.m3u8",
+      "url": "https://hls.tvabierta.net/hls/6monterrey.m3u8",
       "tvg_id": "",
       "slug": "6-monterrey"
     },
@@ -6435,14 +6435,14 @@
       "slug": "milenio"
     },
     {
-      "id": "corazon-tv-d693ca7d",
+      "id": "corazon-tv-20be1361",
       "numero": 546,
       "nombre": "Corazon TV",
       "categoria": "🇵🇦 Panamá",
       "categoria_codigo": "PA",
       "categoria_orden": 125,
       "logo": "https://tvabierta.net/corazontv.png",
-      "url": "https://ca.tvabierta.net/corazontv.m3u8",
+      "url": "https://hls.tvabierta.net/hls/corazontv.m3u8",
       "tvg_id": "",
       "slug": "corazon-tv"
     },
@@ -7071,14 +7071,14 @@
       "slug": "556-tv-reconcavo"
     },
     {
-      "id": "cbc-heartland-9a10f974",
+      "id": "cbc-heartland-d2757f16",
       "numero": 167,
       "nombre": "CBC Heartland",
       "categoria": "📺 Otros",
       "categoria_codigo": "CANADA",
       "categoria_orden": 900,
       "logo": "https://tvabierta.net/cbcheartland.jpg",
-      "url": "https://ca.tvabierta.net/cbcheartland.m3u8",
+      "url": "https://hls.tvabierta.net/hls/cbcheartland.m3u8",
       "tvg_id": "",
       "slug": "cbc-heartland"
     },

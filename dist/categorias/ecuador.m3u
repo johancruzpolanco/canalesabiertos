@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Teleamazonas" tvg-chno="260" tvg-logo="https://tvabierta.net/teleamazonas.png" group-title="🇪🇨 Ecuador",Teleamazonas
 #EXTGRP:🇪🇨 Ecuador
-https://ca.tvabierta.net/teleamazonas.m3u8
+https://hls.tvabierta.net/hls/teleamazonas.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ecuador TV" tvg-chno="261" tvg-logo="https://tvabierta.net/ecuadortv.png" group-title="🇪🇨 Ecuador",Ecuador TV
 #EXTGRP:🇪🇨 Ecuador
 https://hls.tvabierta.net/hls/ecuadortv.m3u8
@@ -10,7 +10,7 @@ https://hls.tvabierta.net/hls/ecuadortv.m3u8
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gamavisión" tvg-chno="263" tvg-logo="https://tvabierta.net/gamavision.png" group-title="🇪🇨 Ecuador",Gamavisión
 #EXTGRP:🇪🇨 Ecuador
-https://ca.tvabierta.net/gamavision.m3u8
+https://hls.tvabierta.net/hls/gamavision.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ecuavisa 2" tvg-chno="264" tvg-logo="https://tvabierta.net/ecuavisa.png" group-title="🇪🇨 Ecuador",Ecuavisa 2
 #EXTGRP:🇪🇨 Ecuador
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8

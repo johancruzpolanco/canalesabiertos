@@ -25,7 +25,7 @@ https://hls.tvabierta.net/hls/009.m3u8
 https://hls.tvabierta.net/hls/010.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telesistema" tvg-chno="11" tvg-logo="https://tvabierta.net/011.png" group-title="🇩🇴 República Dominicana",Telesistema
 #EXTGRP:🇩🇴 República Dominicana
-https://ca.tvabierta.net/011.m3u8
+https://hls.tvabierta.net/hls/011.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleunión" tvg-chno="12" tvg-logo="https://tvabierta.net/teleunion.png" group-title="🇩🇴 República Dominicana",Teleunión
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/012.m3u8
@@ -79,7 +79,7 @@ https://hls.tvabierta.net/hls/cotubanamatv.m3u8
 https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Supercanal" tvg-chno="29" tvg-logo="https://tvabierta.net/supercanal.png" group-title="🇩🇴 República Dominicana",Supercanal
 #EXTGRP:🇩🇴 República Dominicana
-https://ca.tvabierta.net/033.m3u8
+https://hls.tvabierta.net/hls/033.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telecibao" tvg-chno="30" tvg-logo="https://tvabierta.net/telecibao.png" group-title="🇩🇴 República Dominicana",Telecibao
 #EXTGRP:🇩🇴 República Dominicana
 https://edge.essastream.com/telecibaotv/index.m3u8
@@ -340,10 +340,10 @@ https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://us.tvabierta.net/memfs/85fa8c01-bdf6-4555-9e55-f4ca55e9ed97.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemundo PR" tvg-chno="301" tvg-logo="https://tvabierta.net/tpr.png" group-title="🌎 Hispanos",Telemundo PR
 #EXTGRP:🌎 Hispanos
-https://ca.tvabierta.net/tpr.m3u8
+https://hls.tvabierta.net/hls/tpr.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemundo Noreste" tvg-chno="302" tvg-logo="https://tvabierta.net/t.png" group-title="🌎 Hispanos",Telemundo Noreste
 #EXTGRP:🌎 Hispanos
-https://ca.tvabierta.net/telemundonordeste.m3u8
+https://hls.tvabierta.net/hls/telemundonordeste.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Dwe" tvg-chno="303" tvg-logo="https://tvabierta.net/dw.png" group-title="🌎 Hispanos",Dwe
 #EXTGRP:🌎 Hispanos
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
@@ -400,10 +400,10 @@ https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lasestrellas" tvg-chno="321" tvg-logo="https://tvabierta.net/lasestrellas.png" group-title="🌎 Hispanos",Lasestrellas
 #EXTGRP:🌎 Hispanos
-https://ca.tvabierta.net/lasestrellas.m3u8
+https://hls.tvabierta.net/hls/lasestrellas.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Abcnews" tvg-chno="517" tvg-logo="https://tvabierta.net/abcnews.png" group-title="📰 Noticias",Abcnews
 #EXTGRP:📰 Noticias
-https://ca.tvabierta.net/abcnews.m3u8
+https://hls.tvabierta.net/hls/abcnews.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-chno="518" tvg-logo="https://tvabierta.net/cnne.png" group-title="📰 Noticias",CNN
 #EXTGRP:📰 Noticias
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8
@@ -532,7 +532,7 @@ https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 https://dr4jwhk0sty71.cloudfront.net/scheduler/scheduleMaster/444.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Televen" tvg-chno="240" tvg-logo="https://tvabierta.net/televen.png" group-title="⚽ Deportes",Televen
 #EXTGRP:⚽ Deportes
-https://ca.tvabierta.net/televen.m3u8
+https://hls.tvabierta.net/hls/televen.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bein" tvg-chno="241" tvg-logo="https://tvabierta.net/bein.png" group-title="⚽ Deportes",Bein
 #EXTGRP:⚽ Deportes
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
@@ -661,7 +661,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=514
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cbc Kids" tvg-chno="343" tvg-logo="https://tvabierta.net/cbckids.png" group-title="🧒 Infantil",Cbc Kids
 #EXTGRP:🧒 Infantil
-https://ca.tvabierta.net/cbckids.m3u8
+https://hls.tvabierta.net/hls/cbckids.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ctvn" tvg-chno="170" tvg-logo="https://tvabierta.net/ctvn.png" group-title="✝️ Cristianos",Ctvn
 #EXTGRP:✝️ Cristianos
 https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
@@ -925,7 +925,7 @@ https://k20.usastreams.com:8081/tvsur/index.m3u8
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleamazonas" tvg-chno="260" tvg-logo="https://tvabierta.net/teleamazonas.png" group-title="🇪🇨 Ecuador",Teleamazonas
 #EXTGRP:🇪🇨 Ecuador
-https://ca.tvabierta.net/teleamazonas.m3u8
+https://hls.tvabierta.net/hls/teleamazonas.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ecuador TV" tvg-chno="261" tvg-logo="https://tvabierta.net/ecuadortv.png" group-title="🇪🇨 Ecuador",Ecuador TV
 #EXTGRP:🇪🇨 Ecuador
 https://hls.tvabierta.net/hls/ecuadortv.m3u8
@@ -934,7 +934,7 @@ https://hls.tvabierta.net/hls/ecuadortv.m3u8
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gamavisión" tvg-chno="263" tvg-logo="https://tvabierta.net/gamavision.png" group-title="🇪🇨 Ecuador",Gamavisión
 #EXTGRP:🇪🇨 Ecuador
-https://ca.tvabierta.net/gamavision.m3u8
+https://hls.tvabierta.net/hls/gamavision.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ecuavisa 2" tvg-chno="264" tvg-logo="https://tvabierta.net/ecuavisa.png" group-title="🇪🇨 Ecuador",Ecuavisa 2
 #EXTGRP:🇪🇨 Ecuador
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
@@ -1558,7 +1558,7 @@ https://d3c8tise3a7ihl.cloudfront.net/out/v1/20a1877171a242298e4df9e05f4c2070/in
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="6 Monterrey" tvg-chno="512" tvg-logo="https://tvabierta.net/canal6.png" group-title="🇲🇽 México",6 Monterrey
 #EXTGRP:🇲🇽 México
-https://ca.tvabierta.net/6monterrey.m3u8
+https://hls.tvabierta.net/hls/6monterrey.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Azteca Int." tvg-chno="513" tvg-logo="https://tvabierta.net/aztecaint.png" group-title="🇲🇽 México",Azteca Int.
 #EXTGRP:🇲🇽 México
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
@@ -1573,7 +1573,7 @@ https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/playlist.m3u8
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Corazon TV" tvg-chno="546" tvg-logo="https://tvabierta.net/corazontv.png" group-title="🇵🇦 Panamá",Corazon TV
 #EXTGRP:🇵🇦 Panamá
-https://ca.tvabierta.net/corazontv.m3u8
+https://hls.tvabierta.net/hls/corazontv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cosmos TV" tvg-chno="547" tvg-logo="https://tvabierta.net/cosmostv.jpeg" group-title="🇵🇦 Panamá",Cosmos TV
 #EXTGRP:🇵🇦 Panamá
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
@@ -1732,7 +1732,7 @@ https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 https://video04.logicahost.com.br/tvreconcavo/tvreconcavo/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CBC Heartland" tvg-chno="167" tvg-logo="https://tvabierta.net/cbcheartland.jpg" group-title="📺 Otros",CBC Heartland
 #EXTGRP:📺 Otros
-https://ca.tvabierta.net/cbcheartland.m3u8
+https://hls.tvabierta.net/hls/cbcheartland.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Agrotendencia" tvg-chno="222" tvg-logo="https://i.imgur.com/frd60hR.png" group-title="📺 Otros",Agrotendencia
 #EXTGRP:📺 Otros
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8

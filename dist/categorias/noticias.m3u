@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Abcnews" tvg-chno="517" tvg-logo="https://tvabierta.net/abcnews.png" group-title="📰 Noticias",Abcnews
 #EXTGRP:📰 Noticias
-https://ca.tvabierta.net/abcnews.m3u8
+https://hls.tvabierta.net/hls/abcnews.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-chno="518" tvg-logo="https://tvabierta.net/cnne.png" group-title="📰 Noticias",CNN
 #EXTGRP:📰 Noticias
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8

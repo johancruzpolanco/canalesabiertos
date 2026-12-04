@@ -119,7 +119,7 @@ https://hls.tvabierta.net/hls/rumba.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Super7" tvg-chno="42" tvg-logo="https://tvabierta.net/super7.png" group-title="🇩🇴 República Dominicana",Super7
 #EXTGRP:🇩🇴 República Dominicana
 https://stream.haislin.com/super7fm/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Telemetro" tvg-chno="43" tvg-logo="https://tvabierta.net/telemetro.png" group-title="🇩🇴 República Dominicana",Telemetro
+#EXTINF:-1 tvg-id="" tvg-name="Telemetro" tvg-chno="43" tvg-logo="https://tvabierta.net/logos/managed/telemetrotv.png" group-title="🇩🇴 República Dominicana",Telemetro
 #EXTGRP:🇩🇴 República Dominicana
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telenord 10" tvg-chno="44" tvg-logo="https://tvabierta.net/telenord10.png" group-title="🇩🇴 República Dominicana",Telenord 10

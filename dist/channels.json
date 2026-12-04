@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-04 07:29 UTC",
+  "generado": "2026-12-04 20:17 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 742,
-  "hash": "4611a68c2c9a8384591343dc64f72d0163e63829c53dd2d1002a32b7b15e3eb4",
+  "hash": "92ad53a9c5de4ed89db103e5d7d2c09f727ff6765ec963e013a10263003306d8",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -633,7 +633,7 @@
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
-      "logo": "https://tvabierta.net/telemetro.png",
+      "logo": "https://tvabierta.net/logos/managed/telemetrotv.png",
       "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
       "tvg_id": "",
       "slug": "telemetro"

@@ -16,7 +16,7 @@ https://hls.tvabierta.net/hls/telemicrointernacional.m3u8
 https://hls.tvabierta.net/hls/007.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemedios" tvg-chno="8" tvg-logo="https://tvabierta.net/008.png" group-title="🇩🇴 República Dominicana",Telemedios
 #EXTGRP:🇩🇴 República Dominicana
-https://us.tvabierta.net/memfs/8c8c6f31-9a29-431e-b3c3-d4675498e53e.m3u8
+https://hls.tvabierta.net/hls/008.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Colorvisión" tvg-chno="9" tvg-logo="https://tvabierta.net/009.png" group-title="🇩🇴 República Dominicana",Colorvisión
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/009.m3u8
@@ -299,18 +299,18 @@ https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tvh" tvg-chno="104" tvg-logo="https://tvabierta.net/tvh.png" group-title="🇩🇴 República Dominicana",Tvh
 #EXTGRP:🇩🇴 República Dominicana
 https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="008" tvg-chno="105" tvg-logo="https://tvabierta.net/008.png" group-title="🇩🇴 República Dominicana",008
-#EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/008.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Adoram" tvg-chno="106" tvg-logo="https://tvabierta.net/adoramtv.png" group-title="🇩🇴 República Dominicana",Adoram
+#EXTINF:-1 tvg-id="" tvg-name="Adoram" tvg-chno="105" tvg-logo="https://tvabierta.net/adoramtv.png" group-title="🇩🇴 República Dominicana",Adoram
 #EXTGRP:🇩🇴 República Dominicana
 https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Vallenuevo TV" tvg-chno="107" tvg-logo="https://tvabierta.net/vallenuevotv.png" group-title="🇩🇴 República Dominicana",Vallenuevo TV
+#EXTINF:-1 tvg-id="" tvg-name="Vallenuevo TV" tvg-chno="106" tvg-logo="https://tvabierta.net/vallenuevotv.png" group-title="🇩🇴 República Dominicana",Vallenuevo TV
 #EXTGRP:🇩🇴 República Dominicana
 https://vtm1.msinteractiva.com/vallenuevotv/vallenuevotv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Cibaena TV" tvg-chno="108" tvg-logo="https://tvabierta.net/cibaenatv.png" group-title="🇩🇴 República Dominicana",Cibaena TV
+#EXTINF:-1 tvg-id="" tvg-name="Cibaena TV" tvg-chno="107" tvg-logo="https://tvabierta.net/cibaenatv.png" group-title="🇩🇴 República Dominicana",Cibaena TV
 #EXTGRP:🇩🇴 República Dominicana
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV 3" tvg-chno="109" tvg-logo="https://tvabierta.net/televiaducto.png" group-title="🇩🇴 República Dominicana",TV 3
+#EXTINF:-1 tvg-id="" tvg-name="TV 3" tvg-chno="108" tvg-logo="https://tvabierta.net/televiaducto.png" group-title="🇩🇴 República Dominicana",TV 3
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/tv3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Noticiassin" tvg-chno="109" tvg-logo="https://tvabierta.net/noticiassin.jpg" group-title="🇩🇴 República Dominicana",Noticiassin
+#EXTGRP:🇩🇴 República Dominicana
+https://hls.tvabierta.net/hls/noticiassin.m3u8

@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-03 06:12 UTC",
+  "generado": "2026-12-04 07:29 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 742,
-  "hash": "13c9aee2b4397602cdeeba22a6fecf4b03256d2e00019dde8dc06dea55c73d41",
+  "hash": "4611a68c2c9a8384591343dc64f72d0163e63829c53dd2d1002a32b7b15e3eb4",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -207,14 +207,14 @@
       "slug": "antena-7"
     },
     {
-      "id": "telemedios-1d36ef23",
+      "id": "telemedios-a7d6350f",
       "numero": 8,
       "nombre": "Telemedios",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/008.png",
-      "url": "https://us.tvabierta.net/memfs/8c8c6f31-9a29-431e-b3c3-d4675498e53e.m3u8",
+      "url": "https://hls.tvabierta.net/hls/008.m3u8",
       "tvg_id": "",
       "slug": "telemedios"
     },
@@ -1347,20 +1347,8 @@
       "slug": "tvh"
     },
     {
-      "id": "008-a7d6350f",
-      "numero": 105,
-      "nombre": "008",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/008.png",
-      "url": "https://hls.tvabierta.net/hls/008.m3u8",
-      "tvg_id": "",
-      "slug": "008"
-    },
-    {
       "id": "adoram-f8f7ccbf",
-      "numero": 106,
+      "numero": 105,
       "nombre": "Adoram",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1372,7 +1360,7 @@
     },
     {
       "id": "vallenuevotv-30910656",
-      "numero": 107,
+      "numero": 106,
       "nombre": "Vallenuevo TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1384,7 +1372,7 @@
     },
     {
       "id": "cibaenatv-da8d3cad",
-      "numero": 108,
+      "numero": 107,
       "nombre": "Cibaena TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1396,7 +1384,7 @@
     },
     {
       "id": "tv3-064dc376",
-      "numero": 109,
+      "numero": 108,
       "nombre": "TV 3",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1405,6 +1393,18 @@
       "url": "https://hls.tvabierta.net/hls/tv3.m3u8",
       "tvg_id": "",
       "slug": "tv-3"
+    },
+    {
+      "id": "noticiassin-9d454dce",
+      "numero": 109,
+      "nombre": "Noticiassin",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/noticiassin.jpg",
+      "url": "https://hls.tvabierta.net/hls/noticiassin.m3u8",
+      "tvg_id": "",
+      "slug": "noticiassin"
     },
     {
       "id": "cnne-92b94ccc",
@@ -1491,14 +1491,14 @@
       "slug": "t-31"
     },
     {
-      "id": "ntn24-e3e13a7b",
+      "id": "ntn24-2ecf7335",
       "numero": 300,
       "nombre": "Ntn 24",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/ntn24.png",
-      "url": "https://us.tvabierta.net/memfs/85fa8c01-bdf6-4555-9e55-f4ca55e9ed97.m3u8",
+      "url": "https://hls.tvabierta.net/hls/ntn24.m3u8",
       "tvg_id": "",
       "slug": "ntn-24"
     },

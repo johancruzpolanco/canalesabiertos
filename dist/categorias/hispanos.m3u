@@ -22,7 +22,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ntn 24" tvg-chno="300" tvg-logo="https://tvabierta.net/ntn24.png" group-title="🌎 Hispanos",Ntn 24
 #EXTGRP:🌎 Hispanos
-https://us.tvabierta.net/memfs/85fa8c01-bdf6-4555-9e55-f4ca55e9ed97.m3u8
+https://hls.tvabierta.net/hls/ntn24.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemundo PR" tvg-chno="301" tvg-logo="https://tvabierta.net/tpr.png" group-title="🌎 Hispanos",Telemundo PR
 #EXTGRP:🌎 Hispanos
 https://hls.tvabierta.net/hls/tpr.m3u8

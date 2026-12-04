@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
 **Total:** 742 canales en 28 categorías  
-**Actualizado:** 2026-12-03 06:12 UTC  
+**Actualizado:** 2026-12-04 07:29 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
@@ -141,11 +141,11 @@
 - Tvs
 - El Puerto TV
 - Tvh
-- 008
 - Adoram
 - Vallenuevo TV
 - Cibaena TV
 - TV 3
+- Noticiassin
 
 </details>
 

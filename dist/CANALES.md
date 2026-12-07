@@ -1,14 +1,14 @@
 # 📺 Canales disponibles
 
-**Total:** 742 canales en 28 categorías  
-**Actualizado:** 2026-12-06 23:54 UTC  
+**Total:** 743 canales en 28 categorías  
+**Actualizado:** 2026-12-07 06:11 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 105 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 106 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
@@ -39,7 +39,7 @@
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (105 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (106 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -146,6 +146,7 @@
 - Cibaena TV
 - TV 3
 - Noticiassin
+- Micanal
 
 </details>
 

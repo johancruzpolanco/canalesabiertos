@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-06 23:54 UTC",
+  "generado": "2026-12-07 06:11 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
-  "total": 742,
-  "hash": "92ad53a9c5de4ed89db103e5d7d2c09f727ff6765ec963e013a10263003306d8",
+  "total": 743,
+  "hash": "dcc2e721ae6da9a1d02f6fe19144442ab5abdffc49b9f6f77b91ead8e940668f",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
-      "canales": 105,
+      "canales": 106,
       "archivo": "categorias/republica-dominicana.m3u"
     },
     {
@@ -1405,6 +1405,18 @@
       "url": "https://hls.tvabierta.net/hls/noticiassin.m3u8",
       "tvg_id": "",
       "slug": "noticiassin"
+    },
+    {
+      "id": "micanal-6031710d",
+      "numero": 743,
+      "nombre": "Micanal",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/micanal.png",
+      "url": "https://cdn-go.micable.com.do/socio/EnyuvGhdUObPZB2X51siZqZ7K5uP/micanal/playlist.m3u8",
+      "tvg_id": "",
+      "slug": "micanal"
     },
     {
       "id": "cnne-92b94ccc",

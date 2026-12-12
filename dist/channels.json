@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-12 05:04 UTC",
+  "generado": "2026-12-12 21:32 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 743,
-  "hash": "dcc2e721ae6da9a1d02f6fe19144442ab5abdffc49b9f6f77b91ead8e940668f",
+  "hash": "818ab8c27d12fc3efc63a984095b37dc4aed5f0efee4e926c4393f5548ef0303",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -255,14 +255,14 @@
       "slug": "telesistema"
     },
     {
-      "id": "teleunion-558cc386",
+      "id": "teleunion-fb62c24a",
       "numero": 12,
       "nombre": "Teleunión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/teleunion.png",
-      "url": "https://hls.tvabierta.net/hls/012.m3u8",
+      "url": "https://server2grupocam.com/teleunion/TU/playlist.m3u8",
       "tvg_id": "",
       "slug": "teleunion"
     },

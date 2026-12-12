@@ -28,7 +28,7 @@ https://hls.tvabierta.net/hls/010.m3u8
 https://hls.tvabierta.net/hls/011.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleunión" tvg-chno="12" tvg-logo="https://tvabierta.net/teleunion.png" group-title="🇩🇴 República Dominicana",Teleunión
 #EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/012.m3u8
+https://server2grupocam.com/teleunion/TU/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telecentro" tvg-chno="13" tvg-logo="https://tvabierta.net/013.png" group-title="🇩🇴 República Dominicana",Telecentro
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/013.m3u8

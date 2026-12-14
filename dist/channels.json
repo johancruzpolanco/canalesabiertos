@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-13 11:39 UTC",
+  "generado": "2026-12-14 03:13 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 743,
-  "hash": "818ab8c27d12fc3efc63a984095b37dc4aed5f0efee4e926c4393f5548ef0303",
+  "hash": "273b5130f5efd9e7256e856ee8acf89a06d5c58dd045055acb257b50ca563741",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -531,14 +531,14 @@
       "slug": "acento-tv"
     },
     {
-      "id": "coral-463bf9f4",
+      "id": "coral-e6690e9d",
       "numero": 35,
       "nombre": "Coral",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/039.png",
-      "url": "https://hls.tvabierta.net/hls/039.m3u8",
+      "url": "https://play.tvabierta.net/today/god/39",
       "tvg_id": "",
       "slug": "coral"
     },

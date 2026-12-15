@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-14 03:13 UTC",
+  "generado": "2026-12-15 00:30 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 743,
-  "hash": "273b5130f5efd9e7256e856ee8acf89a06d5c58dd045055acb257b50ca563741",
+  "hash": "b762dd306c782e8e7f67a1f7c737314e7a99aaf60bdb0b54bba64c1ec92df0ca",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -1683,14 +1683,14 @@
       "slug": "martinoticias"
     },
     {
-      "id": "oromartv-14346b22",
+      "id": "oromartv-d2366bf1",
       "numero": 315,
       "nombre": "Oromar TV",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/oromartv.png",
-      "url": "https://play.tvabierta.net/live/0/0/1095.m3u8",
+      "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
       "tvg_id": "",
       "slug": "oromar-tv"
     },

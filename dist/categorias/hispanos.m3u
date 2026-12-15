@@ -67,7 +67,7 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Oromar TV" tvg-chno="315" tvg-logo="https://tvabierta.net/oromartv.png" group-title="🌎 Hispanos",Oromar TV
 #EXTGRP:🌎 Hispanos
-https://play.tvabierta.net/live/0/0/1095.m3u8
+https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rte" tvg-chno="316" tvg-logo="https://tvabierta.net/rt.png" group-title="🌎 Hispanos",Rte
 #EXTGRP:🌎 Hispanos
 https://hls.tvabierta.net/hls/rt.m3u8

@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-16 01:53 UTC",
+  "generado": "2026-12-16 16:41 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 743,
-  "hash": "b762dd306c782e8e7f67a1f7c737314e7a99aaf60bdb0b54bba64c1ec92df0ca",
+  "hash": "5526ab6bd7e5cfbb78a17ee548e95934412927ee0f97badb3bf1f23db9d934f9",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -255,14 +255,14 @@
       "slug": "telesistema"
     },
     {
-      "id": "teleunion-fb62c24a",
+      "id": "teleunion-558cc386",
       "numero": 12,
       "nombre": "Teleunión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/teleunion.png",
-      "url": "https://server2grupocam.com/teleunion/TU/playlist.m3u8",
+      "url": "https://hls.tvabierta.net/hls/012.m3u8",
       "tvg_id": "",
       "slug": "teleunion"
     },
@@ -531,14 +531,14 @@
       "slug": "acento-tv"
     },
     {
-      "id": "coral-e6690e9d",
+      "id": "coral-463bf9f4",
       "numero": 35,
       "nombre": "Coral",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/039.png",
-      "url": "https://play.tvabierta.net/today/god/39",
+      "url": "https://hls.tvabierta.net/hls/039.m3u8",
       "tvg_id": "",
       "slug": "coral"
     },

@@ -1,18 +1,18 @@
 # 📺 Canales disponibles
 
-**Total:** 743 canales en 28 categorías  
-**Actualizado:** 2026-12-18 21:34 UTC  
+**Total:** 726 canales en 28 categorías  
+**Actualizado:** 2026-12-19 03:50 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 106 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 90 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
-| 🎬 Películas y Series | 11 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
+| 🎬 Películas y Series | 12 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
 | 🧒 Infantil | 13 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
 | ✝️ Cristianos | 23 | [`cristianos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/cristianos.m3u) |
 | 📈 Trading y Finanzas | 8 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
@@ -23,7 +23,7 @@
 | 🇨🇱 Chile | 13 | [`chile.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/chile.m3u) |
 | 🇨🇴 Colombia | 13 | [`colombia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/colombia.m3u) |
 | 🇨🇷 Costa Rica | 4 | [`costa-rica.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/costa-rica.m3u) |
-| 🇪🇨 Ecuador | 7 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
+| 🇪🇨 Ecuador | 6 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
 | 🇸🇻 El Salvador | 2 | [`el-salvador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/el-salvador.m3u) |
 | 🇪🇸 España | 12 | [`espana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/espana.m3u) |
 | 🇺🇸 Estados Unidos | 159 | [`estados-unidos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/estados-unidos.m3u) |
@@ -35,25 +35,17 @@
 | 🇵🇪 Perú | 6 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
 | 🇻🇪 Venezuela | 10 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 193 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 📺 Otros | 192 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (106 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (90 canales)</summary>
 
 - Misionel TV
 - RTVD
-- Telemicro
-- Telemicrointernacional
 - Antena 7
-- Telemedios
-- Colorvisión
-- Teleantillas
-- Telesistema
 - Teleunión
-- Telecentro
 - 14 TV
-- Digital 15
 - TV Luz
 - Xtremo Channel
 - Canal 19
@@ -70,16 +62,10 @@
 - Supercanal
 - Telecibao
 - El Seis
-- CDN Deportes
-- CDN 37
-- Acento TV
-- Coral
 - Ctt 49
 - Bajo Techo TV
 - Punta Cana TV
-- ZTV
 - Zol
-- Rumba
 - Super7
 - Telemetro
 - Telenord 10
@@ -91,8 +77,6 @@
 - Caoba TV
 - Radioemanuel
 - Coco TV
-- Cntmas
-- Portaldigital TV
 - Telecanal 12
 - Latinostvny
 - Manaclar TV
@@ -142,11 +126,11 @@
 - El Puerto TV
 - Tvh
 - Adoram
-- Vallenuevo TV
 - Cibaena TV
-- TV 3
 - Noticiassin
 - Micanal
+- Portaldigital TV
+- TV Hispanic
 
 </details>
 
@@ -257,7 +241,7 @@
 
 </details>
 
-<details><summary><b>🎬 Películas y Series</b> (11 canales)</summary>
+<details><summary><b>🎬 Películas y Series</b> (12 canales)</summary>
 
 - Canela
 - Pelimex
@@ -270,6 +254,7 @@
 - LG +1
 - Runtime Series
 - Ladescarga TV
+- Megacine TV
 
 </details>
 
@@ -423,11 +408,10 @@
 
 </details>
 
-<details><summary><b>🇪🇨 Ecuador</b> (7 canales)</summary>
+<details><summary><b>🇪🇨 Ecuador</b> (6 canales)</summary>
 
 - Teleamazonas
 - Ecuador TV
-- Ecuadortv 2
 - Gamavisión
 - Ecuavisa 2
 - Ecuavisa 1
@@ -693,7 +677,7 @@
 - Antenasur
 - Latina.pe
 - Conecta2
-- Latremenda TV
+- La Tremenda TV
 
 </details>
 
@@ -724,9 +708,8 @@
 
 </details>
 
-<details><summary><b>📺 Otros</b> (193 canales)</summary>
+<details><summary><b>📺 Otros</b> (192 canales)</summary>
 
-- Aion
 - TVE
 - 654 | TV Nordestina
 - 601 | TV CNB

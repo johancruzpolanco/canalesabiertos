@@ -269,6 +269,9 @@ https://edge.essastream.com/portaldigital/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Hispanic" tvg-chno="725" tvg-logo="https://tvabierta.net/logos/managed/tvhispanic.jpg" group-title="🇩🇴 República Dominicana",TV Hispanic
 #EXTGRP:🇩🇴 República Dominicana
 https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telemicro" tvg-chno="727" tvg-logo="https://tvabierta.net/005.png" group-title="🇩🇴 República Dominicana",Telemicro
+#EXTGRP:🇩🇴 República Dominicana
+https://72.251.5.171:8443/live/telemicrocast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN en Español" tvg-chno="273" tvg-logo="https://tvabierta.net/cnn.jpg" group-title="🌎 Hispanos",CNN en Español
 #EXTGRP:🌎 Hispanos
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-lges/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]

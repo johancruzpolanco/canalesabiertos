@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-20 21:04 UTC",
+  "generado": "2026-12-21 03:56 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
-  "total": 726,
-  "hash": "71682c251cf2d8b30098286e2258bcb09757ee57bef10bcdd0cf3c466eaa501b",
+  "total": 727,
+  "hash": "e1db35aa727d8df163c1c9df39f116ae0669cd6bd686913042dec83c3ea3ac2e",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
-      "canales": 90,
+      "canales": 91,
       "archivo": "categorias/republica-dominicana.m3u"
     },
     {
@@ -1225,6 +1225,18 @@
       "url": "https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8",
       "tvg_id": "",
       "slug": "tv-hispanic"
+    },
+    {
+      "id": "telemicro-686b2a0e",
+      "numero": 727,
+      "nombre": "Telemicro",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/005.png",
+      "url": "https://72.251.5.171:8443/live/telemicrocast_1080p/playlist.m3u8",
+      "tvg_id": "",
+      "slug": "telemicro"
     },
     {
       "id": "cnne-92b94ccc",

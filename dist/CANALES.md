@@ -1,14 +1,14 @@
 # 📺 Canales disponibles
 
-**Total:** 729 canales en 28 categorías  
-**Actualizado:** 2026-12-22 00:01 UTC  
+**Total:** 733 canales en 28 categorías  
+**Actualizado:** 2026-12-22 13:28 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 93 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 98 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
@@ -34,25 +34,28 @@
 | 🇵🇦 Panamá | 2 | [`panama.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/panama.m3u) |
 | 🇵🇪 Perú | 6 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
-| 🇻🇪 Venezuela | 10 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
+| 🇻🇪 Venezuela | 9 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
 | 📺 Otros | 192 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (93 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (98 canales)</summary>
 
 - Misionel TV
 - RTVD
 - Telemicro
+- Telemicrointernacional
 - Antena 7
 - Teleunión
 - 14 TV
 - Telemedios
 - TV Luz
 - Colorvisión
+- Telecentro
 - Xtremo Channel
 - Canal 19
 - Cielo TV
+- Digital 15
 - Antena 21
 - Multivisión
 - Bellavisión
@@ -72,6 +75,8 @@
 - Super7
 - Telemetro
 - Telenord 10
+- CDN Deportes
+- CDN 37
 - Telenord 8
 - Teleimpacto
 - Santacruz TV
@@ -696,9 +701,8 @@
 
 </details>
 
-<details><summary><b>🇻🇪 Venezuela</b> (10 canales)</summary>
+<details><summary><b>🇻🇪 Venezuela</b> (9 canales)</summary>
 
-- VTV
 - Promar TV
 - Globovision
 - TV Familia

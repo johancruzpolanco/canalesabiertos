@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Sinart" tvg-chno="207" tvg-logo="https://tvabierta.net/sinart.jpeg" group-title="🇨🇷 Costa Rica",Sinart
 #EXTGRP:🇨🇷 Costa Rica
-https://hls.tvabierta.net/hls/sinart.m3u8
+https://tvabierta.net/dm/x7vh8g3.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Turrialba Digital" tvg-chno="208" tvg-logo="https://tvabierta.net/turrialbadigital.jpg" group-title="🇨🇷 Costa Rica",Turrialba Digital
 #EXTGRP:🇨🇷 Costa Rica
 https://cloudvideo.servers10.com:8081/8230/index.m3u8

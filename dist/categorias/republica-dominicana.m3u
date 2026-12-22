@@ -10,7 +10,7 @@ https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 https://72.251.5.171:8443/live/telemicrocast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemicrointernacional" tvg-chno="6" tvg-logo="https://tvabierta.net/telemicrointernacional.png" group-title="🇩🇴 República Dominicana",Telemicrointernacional
 #EXTGRP:🇩🇴 República Dominicana
-https://live2.telemicro.com.do/live/internacionalcast_1080/playlist.m3u8
+https://72.251.5.171:8443/live/internacional/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Antena 7" tvg-chno="7" tvg-logo="https://tvabierta.net/007.png" group-title="🇩🇴 República Dominicana",Antena 7
 #EXTGRP:🇩🇴 República Dominicana
 https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
@@ -31,7 +31,7 @@ https://hls.tvabierta.net/hls/tvluz.m3u8
 https://tvabierta.net/dm/x7gy059.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telecentro" tvg-chno="13" tvg-logo="https://tvabierta.net/013.png" group-title="🇩🇴 República Dominicana",Telecentro
 #EXTGRP:🇩🇴 República Dominicana
-https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
+https://72.251.5.171:8443/live/13/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Xtremo Channel" tvg-chno="14" tvg-logo="https://tvabierta.net/xtremochannel.png" group-title="🇩🇴 República Dominicana",Xtremo Channel
 #EXTGRP:🇩🇴 República Dominicana
 https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8
@@ -67,7 +67,7 @@ https://stream.haislin.com/entelevision/index.m3u8
 https://hls.tvabierta.net/hls/029.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cotubanama TV" tvg-chno="25" tvg-logo="https://tvabierta.net/cotubanamatv.png" group-title="🇩🇴 República Dominicana",Cotubanama TV
 #EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/cotubanamatv.m3u8
+https://host.streamingnation.live/p/3588/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ahora TV" tvg-chno="26" tvg-logo="https://tvabierta.net/003.png" group-title="🇩🇴 República Dominicana",Ahora TV
 #EXTGRP:🇩🇴 República Dominicana
 https://stream.haislin.com/ahoratv/index.m3u8
@@ -91,7 +91,7 @@ https://cdnfox.hostlagarto.com/bajotechotv/index.m3u8
 https://cdnfox.hostlagarto.com/puntacanatv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Zol" tvg-chno="33" tvg-logo="https://tvabierta.net/zol.png" group-title="🇩🇴 República Dominicana",Zol
 #EXTGRP:🇩🇴 República Dominicana
-https://tvabierta.net/dm/x9imtbq.m3u8
+https://tvabierta.net/dm/x9ijobo.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Super7" tvg-chno="34" tvg-logo="https://tvabierta.net/super7.png" group-title="🇩🇴 República Dominicana",Super7
 #EXTGRP:🇩🇴 República Dominicana
 https://stream.haislin.com/super7fm/index.m3u8
@@ -284,12 +284,15 @@ https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noticiassin" tvg-chno="98" tvg-logo="https://tvabierta.net/noticiassin.jpg" group-title="🇩🇴 República Dominicana",Noticiassin
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/noticiassin.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Micanal" tvg-chno="730" tvg-logo="https://tvabierta.net/micanal.png" group-title="🇩🇴 República Dominicana",Micanal
+#EXTINF:-1 tvg-id="" tvg-name="Micanal" tvg-chno="729" tvg-logo="https://tvabierta.net/micanal.png" group-title="🇩🇴 República Dominicana",Micanal
 #EXTGRP:🇩🇴 República Dominicana
 https://cdn-go.micable.com.do/socio/EnyuvGhdUObPZB2X51siZqZ7K5uP/micanal/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Portaldigital TV" tvg-chno="731" tvg-logo="" group-title="🇩🇴 República Dominicana",Portaldigital TV
+#EXTINF:-1 tvg-id="" tvg-name="Portaldigital TV" tvg-chno="730" tvg-logo="" group-title="🇩🇴 República Dominicana",Portaldigital TV
 #EXTGRP:🇩🇴 República Dominicana
 https://edge.essastream.com/portaldigital/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Hispanic" tvg-chno="732" tvg-logo="https://tvabierta.net/logos/managed/tvhispanic.jpg" group-title="🇩🇴 República Dominicana",TV Hispanic
+#EXTINF:-1 tvg-id="" tvg-name="TV Hispanic" tvg-chno="731" tvg-logo="https://tvabierta.net/logos/managed/tvhispanic.jpg" group-title="🇩🇴 República Dominicana",TV Hispanic
 #EXTGRP:🇩🇴 República Dominicana
 https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telefuturo" tvg-chno="733" tvg-logo="" group-title="🇩🇴 República Dominicana",Telefuturo
+#EXTGRP:🇩🇴 República Dominicana
+https://tvabierta.net/dm/x9imtbq.m3u8

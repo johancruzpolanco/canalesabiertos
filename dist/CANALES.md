@@ -1,14 +1,14 @@
 # 📺 Canales disponibles
 
-**Total:** 727 canales en 28 categorías  
-**Actualizado:** 2026-12-21 14:13 UTC  
+**Total:** 729 canales en 28 categorías  
+**Actualizado:** 2026-12-22 00:01 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 91 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🇩🇴 República Dominicana | 93 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
 | 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
@@ -39,14 +39,17 @@
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (91 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (93 canales)</summary>
 
 - Misionel TV
 - RTVD
+- Telemicro
 - Antena 7
 - Teleunión
 - 14 TV
+- Telemedios
 - TV Luz
+- Colorvisión
 - Xtremo Channel
 - Canal 19
 - Cielo TV
@@ -131,7 +134,6 @@
 - Micanal
 - Portaldigital TV
 - TV Hispanic
-- Telemicro
 
 </details>
 

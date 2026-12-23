@@ -7,7 +7,7 @@ https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist/am
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bethel TV" tvg-chno="282" tvg-logo="https://tvabierta.net/bethel.png" group-title="🌎 Hispanos",Bethel TV
 #EXTGRP:🌎 Hispanos
-https://hls.tvabierta.net/hls/betheltv.m3u8
+https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="EWTN" tvg-chno="283" tvg-logo="https://tvabierta.net/ewtn.png" group-title="🌎 Hispanos",EWTN
 #EXTGRP:🌎 Hispanos
 https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8

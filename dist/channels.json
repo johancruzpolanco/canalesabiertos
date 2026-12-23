@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-22 22:43 UTC",
+  "generado": "2026-12-23 04:46 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 733,
-  "hash": "c1b4905feb0dfe0cf429ab560f1c3619f1ff3d326db7fffc97812a7d04b7f335",
+  "hash": "d8ec2596b385794dea80dc489cc954fdfa6f6c9f9ba26accf50038d49a765a57",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -207,32 +207,8 @@
       "slug": "antena-7"
     },
     {
-      "id": "teleunion-fb62c24a",
-      "numero": 8,
-      "nombre": "Teleunión",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/teleunion.png",
-      "url": "https://server2grupocam.com/teleunion/TU/playlist.m3u8",
-      "tvg_id": "",
-      "slug": "teleunion"
-    },
-    {
-      "id": "14tv-b4995c00",
-      "numero": 9,
-      "nombre": "14 TV",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/014.png",
-      "url": "https://stream.haislin.com/14tv/index.m3u8",
-      "tvg_id": "",
-      "slug": "14-tv"
-    },
-    {
       "id": "telemedios-aa6a7066",
-      "numero": 10,
+      "numero": 8,
       "nombre": "Telemedios",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -243,20 +219,8 @@
       "slug": "telemedios"
     },
     {
-      "id": "tvluz-63bb0d91",
-      "numero": 11,
-      "nombre": "TV Luz",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/017.png",
-      "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
-      "tvg_id": "",
-      "slug": "tv-luz"
-    },
-    {
       "id": "colorvision-fccd1ed0",
-      "numero": 12,
+      "numero": 9,
       "nombre": "Colorvisión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -267,8 +231,32 @@
       "slug": "colorvision"
     },
     {
+      "id": "xtremochannel-90498f17",
+      "numero": 10,
+      "nombre": "Xtremo Channel",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/xtremochannel.png",
+      "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8",
+      "tvg_id": "",
+      "slug": "xtremo-channel"
+    },
+    {
+      "id": "teleunion-fb62c24a",
+      "numero": 11,
+      "nombre": "Teleunión",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/teleunion.png",
+      "url": "https://server2grupocam.com/teleunion/TU/playlist.m3u8",
+      "tvg_id": "",
+      "slug": "teleunion"
+    },
+    {
       "id": "telecentro-2dd709c9",
-      "numero": 13,
+      "numero": 12,
       "nombre": "Telecentro",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -279,16 +267,28 @@
       "slug": "telecentro"
     },
     {
-      "id": "xtremochannel-90498f17",
-      "numero": 14,
-      "nombre": "Xtremo Channel",
+      "id": "digital15-e28815c9",
+      "numero": 13,
+      "nombre": "Digital 15",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
-      "logo": "https://tvabierta.net/xtremochannel.png",
-      "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8",
+      "logo": "https://tvabierta.net/015.png",
+      "url": "https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8",
       "tvg_id": "",
-      "slug": "xtremo-channel"
+      "slug": "digital-15"
+    },
+    {
+      "id": "14tv-b4995c00",
+      "numero": 14,
+      "nombre": "14 TV",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/014.png",
+      "url": "https://stream.haislin.com/14tv/index.m3u8",
+      "tvg_id": "",
+      "slug": "14-tv"
     },
     {
       "id": "canal-19-061b6b29",
@@ -303,44 +303,20 @@
       "slug": "canal-19"
     },
     {
-      "id": "cielotv-8de7e3cf",
+      "id": "tvluz-63bb0d91",
       "numero": 16,
-      "nombre": "Cielo TV",
+      "nombre": "TV Luz",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
-      "logo": "https://tvabierta.net/cielotv.png",
-      "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
+      "logo": "https://tvabierta.net/017.png",
+      "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
       "tvg_id": "",
-      "slug": "cielo-tv"
-    },
-    {
-      "id": "digital15-e28815c9",
-      "numero": 17,
-      "nombre": "Digital 15",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/015.png",
-      "url": "https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8",
-      "tvg_id": "",
-      "slug": "digital-15"
-    },
-    {
-      "id": "antena21-e7c1670f",
-      "numero": 18,
-      "nombre": "Antena 21",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/021.png",
-      "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
-      "tvg_id": "",
-      "slug": "antena-21"
+      "slug": "tv-luz"
     },
     {
       "id": "multivision-11c86c8f",
-      "numero": 19,
+      "numero": 17,
       "nombre": "Multivisión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -352,7 +328,7 @@
     },
     {
       "id": "bellavision-efe18ceb",
-      "numero": 20,
+      "numero": 18,
       "nombre": "Bellavisión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -363,56 +339,32 @@
       "slug": "bellavision"
     },
     {
-      "id": "makaoradio-7b9bab84",
-      "numero": 21,
-      "nombre": "Makaoradio",
+      "id": "cielotv-8de7e3cf",
+      "numero": 19,
+      "nombre": "Cielo TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
-      "logo": "https://tvabierta.net/026.png",
-      "url": "https://live.obslivestream.com/makaomux/index.m3u8",
+      "logo": "https://tvabierta.net/cielotv.png",
+      "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
       "tvg_id": "",
-      "slug": "makaoradio"
+      "slug": "cielo-tv"
     },
     {
-      "id": "rnn-146afa07",
-      "numero": 22,
-      "nombre": "RNN",
+      "id": "antena21-e7c1670f",
+      "numero": 20,
+      "nombre": "Antena 21",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
-      "logo": "https://tvabierta.net/027.png",
-      "url": "https://live.obitv.com.do/canal27.m3u8",
+      "logo": "https://tvabierta.net/021.png",
+      "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
       "tvg_id": "",
-      "slug": "rnn"
-    },
-    {
-      "id": "entelevision-5a4995ae",
-      "numero": 23,
-      "nombre": "En Televisión",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/entelevision.png",
-      "url": "https://stream.haislin.com/entelevision/index.m3u8",
-      "tvg_id": "",
-      "slug": "en-television"
-    },
-    {
-      "id": "teleuniverso-bf647c13",
-      "numero": 24,
-      "nombre": "Teleuniverso",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/029.png",
-      "url": "https://hls.tvabierta.net/hls/029.m3u8",
-      "tvg_id": "",
-      "slug": "teleuniverso"
+      "slug": "antena-21"
     },
     {
       "id": "cotubanamatv-eb35aa0c",
-      "numero": 25,
+      "numero": 21,
       "nombre": "Cotubanama TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -424,7 +376,7 @@
     },
     {
       "id": "ahoratv-722293b4",
-      "numero": 26,
+      "numero": 22,
       "nombre": "Ahora TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -435,8 +387,20 @@
       "slug": "ahora-tv"
     },
     {
+      "id": "makaoradio-7b9bab84",
+      "numero": 23,
+      "nombre": "Makaoradio",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/026.png",
+      "url": "https://live.obslivestream.com/makaomux/index.m3u8",
+      "tvg_id": "",
+      "slug": "makaoradio"
+    },
+    {
       "id": "supercanal-030aa9fd",
-      "numero": 27,
+      "numero": 24,
       "nombre": "Supercanal",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -447,8 +411,20 @@
       "slug": "supercanal"
     },
     {
+      "id": "rnn-146afa07",
+      "numero": 25,
+      "nombre": "RNN",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/027.png",
+      "url": "https://live.obitv.com.do/canal27.m3u8",
+      "tvg_id": "",
+      "slug": "rnn"
+    },
+    {
       "id": "telecibao-f2987599",
-      "numero": 28,
+      "numero": 26,
       "nombre": "Telecibao",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -460,7 +436,7 @@
     },
     {
       "id": "elseis-83d137e4",
-      "numero": 29,
+      "numero": 27,
       "nombre": "El Seis",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -472,7 +448,7 @@
     },
     {
       "id": "ctt49-5195fcbd",
-      "numero": 30,
+      "numero": 28,
       "nombre": "Ctt 49",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -483,8 +459,20 @@
       "slug": "ctt-49"
     },
     {
+      "id": "teleuniverso-411a0139",
+      "numero": 29,
+      "nombre": "Teleuniverso",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/029.png",
+      "url": "https://tvabierta.net/dm/xaio352.m3u8",
+      "tvg_id": "",
+      "slug": "teleuniverso"
+    },
+    {
       "id": "bajotechotv-d80854fe",
-      "numero": 31,
+      "numero": 30,
       "nombre": "Bajo Techo TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -493,6 +481,18 @@
       "url": "https://cdnfox.hostlagarto.com/bajotechotv/index.m3u8",
       "tvg_id": "",
       "slug": "bajo-techo-tv"
+    },
+    {
+      "id": "entelevision-5a4995ae",
+      "numero": 31,
+      "nombre": "En Televisión",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/entelevision.png",
+      "url": "https://stream.haislin.com/entelevision/index.m3u8",
+      "tvg_id": "",
+      "slug": "en-television"
     },
     {
       "id": "punta-cana-tv-814eea71",
@@ -1359,14 +1359,14 @@
       "slug": "euronews"
     },
     {
-      "id": "betheltv-2c2adf43",
+      "id": "betheltv-dee08f94",
       "numero": 282,
       "nombre": "Bethel TV",
       "categoria": "🌎 Hispanos",
       "categoria_codigo": "HISPANOS",
       "categoria_orden": 20,
       "logo": "https://tvabierta.net/bethel.png",
-      "url": "https://hls.tvabierta.net/hls/betheltv.m3u8",
+      "url": "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8",
       "tvg_id": "",
       "slug": "bethel-tv"
     },

@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
 **Total:** 733 canales en 28 categorías  
-**Actualizado:** 2026-12-22 22:43 UTC  
+**Actualizado:** 2026-12-23 04:46 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
@@ -46,30 +46,30 @@
 - Telemicro
 - Telemicrointernacional
 - Antena 7
-- Teleunión
-- 14 TV
 - Telemedios
-- TV Luz
 - Colorvisión
-- Telecentro
 - Xtremo Channel
-- Canal 19
-- Cielo TV
+- Teleunión
+- Telecentro
 - Digital 15
-- Antena 21
+- 14 TV
+- Canal 19
+- TV Luz
 - Multivisión
 - Bellavisión
-- Makaoradio
-- RNN
-- En Televisión
-- Teleuniverso
+- Cielo TV
+- Antena 21
 - Cotubanama TV
 - Ahora TV
+- Makaoradio
 - Supercanal
+- RNN
 - Telecibao
 - El Seis
 - Ctt 49
+- Teleuniverso
 - Bajo Techo TV
+- En Televisión
 - Punta Cana TV
 - Zol
 - Super7

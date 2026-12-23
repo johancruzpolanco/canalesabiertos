@@ -14,78 +14,78 @@ https://72.251.5.171:8443/live/internacional/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Antena 7" tvg-chno="7" tvg-logo="https://tvabierta.net/007.png" group-title="🇩🇴 República Dominicana",Antena 7
 #EXTGRP:🇩🇴 República Dominicana
 https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Teleunión" tvg-chno="8" tvg-logo="https://tvabierta.net/teleunion.png" group-title="🇩🇴 República Dominicana",Teleunión
-#EXTGRP:🇩🇴 República Dominicana
-https://server2grupocam.com/teleunion/TU/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="14 TV" tvg-chno="9" tvg-logo="https://tvabierta.net/014.png" group-title="🇩🇴 República Dominicana",14 TV
-#EXTGRP:🇩🇴 República Dominicana
-https://stream.haislin.com/14tv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Telemedios" tvg-chno="10" tvg-logo="https://tvabierta.net/008.png" group-title="🇩🇴 República Dominicana",Telemedios
+#EXTINF:-1 tvg-id="" tvg-name="Telemedios" tvg-chno="8" tvg-logo="https://tvabierta.net/008.png" group-title="🇩🇴 República Dominicana",Telemedios
 #EXTGRP:🇩🇴 República Dominicana
 https://tvabierta.net/dm/x9hvyy0.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Luz" tvg-chno="11" tvg-logo="https://tvabierta.net/017.png" group-title="🇩🇴 República Dominicana",TV Luz
-#EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/tvluz.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Colorvisión" tvg-chno="12" tvg-logo="https://tvabierta.net/009.png" group-title="🇩🇴 República Dominicana",Colorvisión
+#EXTINF:-1 tvg-id="" tvg-name="Colorvisión" tvg-chno="9" tvg-logo="https://tvabierta.net/009.png" group-title="🇩🇴 República Dominicana",Colorvisión
 #EXTGRP:🇩🇴 República Dominicana
 https://tvabierta.net/dm/x7gy059.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Telecentro" tvg-chno="13" tvg-logo="https://tvabierta.net/013.png" group-title="🇩🇴 República Dominicana",Telecentro
-#EXTGRP:🇩🇴 República Dominicana
-https://72.251.5.171:8443/live/13/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Xtremo Channel" tvg-chno="14" tvg-logo="https://tvabierta.net/xtremochannel.png" group-title="🇩🇴 República Dominicana",Xtremo Channel
+#EXTINF:-1 tvg-id="" tvg-name="Xtremo Channel" tvg-chno="10" tvg-logo="https://tvabierta.net/xtremochannel.png" group-title="🇩🇴 República Dominicana",Xtremo Channel
 #EXTGRP:🇩🇴 República Dominicana
 https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Teleunión" tvg-chno="11" tvg-logo="https://tvabierta.net/teleunion.png" group-title="🇩🇴 República Dominicana",Teleunión
+#EXTGRP:🇩🇴 República Dominicana
+https://server2grupocam.com/teleunion/TU/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telecentro" tvg-chno="12" tvg-logo="https://tvabierta.net/013.png" group-title="🇩🇴 República Dominicana",Telecentro
+#EXTGRP:🇩🇴 República Dominicana
+https://72.251.5.171:8443/live/13/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Digital 15" tvg-chno="13" tvg-logo="https://tvabierta.net/015.png" group-title="🇩🇴 República Dominicana",Digital 15
+#EXTGRP:🇩🇴 República Dominicana
+https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="14 TV" tvg-chno="14" tvg-logo="https://tvabierta.net/014.png" group-title="🇩🇴 República Dominicana",14 TV
+#EXTGRP:🇩🇴 República Dominicana
+https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal 19" tvg-chno="15" tvg-logo="https://tvabierta.net/019.png" group-title="🇩🇴 República Dominicana",Canal 19
 #EXTGRP:🇩🇴 República Dominicana
 https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Cielo TV" tvg-chno="16" tvg-logo="https://tvabierta.net/cielotv.png" group-title="🇩🇴 República Dominicana",Cielo TV
+#EXTINF:-1 tvg-id="" tvg-name="TV Luz" tvg-chno="16" tvg-logo="https://tvabierta.net/017.png" group-title="🇩🇴 República Dominicana",TV Luz
 #EXTGRP:🇩🇴 República Dominicana
-https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Digital 15" tvg-chno="17" tvg-logo="https://tvabierta.net/015.png" group-title="🇩🇴 República Dominicana",Digital 15
-#EXTGRP:🇩🇴 República Dominicana
-https://72.251.5.171:8443/live/digital15cast_1080p/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Antena 21" tvg-chno="18" tvg-logo="https://tvabierta.net/021.png" group-title="🇩🇴 República Dominicana",Antena 21
-#EXTGRP:🇩🇴 República Dominicana
-https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Multivisión" tvg-chno="19" tvg-logo="https://tvabierta.net/022.png" group-title="🇩🇴 República Dominicana",Multivisión
+https://hls.tvabierta.net/hls/tvluz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Multivisión" tvg-chno="17" tvg-logo="https://tvabierta.net/022.png" group-title="🇩🇴 República Dominicana",Multivisión
 #EXTGRP:🇩🇴 República Dominicana
 https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bellavisión" tvg-chno="20" tvg-logo="https://tvabierta.net/bellavision.png" group-title="🇩🇴 República Dominicana",Bellavisión
+#EXTINF:-1 tvg-id="" tvg-name="Bellavisión" tvg-chno="18" tvg-logo="https://tvabierta.net/bellavision.png" group-title="🇩🇴 República Dominicana",Bellavisión
 #EXTGRP:🇩🇴 República Dominicana
 https://cdnfox.hostlagarto.com/bellavision8hd/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Makaoradio" tvg-chno="21" tvg-logo="https://tvabierta.net/026.png" group-title="🇩🇴 República Dominicana",Makaoradio
+#EXTINF:-1 tvg-id="" tvg-name="Cielo TV" tvg-chno="19" tvg-logo="https://tvabierta.net/cielotv.png" group-title="🇩🇴 República Dominicana",Cielo TV
 #EXTGRP:🇩🇴 República Dominicana
-https://live.obslivestream.com/makaomux/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="RNN" tvg-chno="22" tvg-logo="https://tvabierta.net/027.png" group-title="🇩🇴 República Dominicana",RNN
+https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Antena 21" tvg-chno="20" tvg-logo="https://tvabierta.net/021.png" group-title="🇩🇴 República Dominicana",Antena 21
 #EXTGRP:🇩🇴 República Dominicana
-https://live.obitv.com.do/canal27.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="En Televisión" tvg-chno="23" tvg-logo="https://tvabierta.net/entelevision.png" group-title="🇩🇴 República Dominicana",En Televisión
-#EXTGRP:🇩🇴 República Dominicana
-https://stream.haislin.com/entelevision/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Teleuniverso" tvg-chno="24" tvg-logo="https://tvabierta.net/029.png" group-title="🇩🇴 República Dominicana",Teleuniverso
-#EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/029.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Cotubanama TV" tvg-chno="25" tvg-logo="https://tvabierta.net/cotubanamatv.png" group-title="🇩🇴 República Dominicana",Cotubanama TV
+https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cotubanama TV" tvg-chno="21" tvg-logo="https://tvabierta.net/cotubanamatv.png" group-title="🇩🇴 República Dominicana",Cotubanama TV
 #EXTGRP:🇩🇴 República Dominicana
 https://host.streamingnation.live/p/3588/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ahora TV" tvg-chno="26" tvg-logo="https://tvabierta.net/003.png" group-title="🇩🇴 República Dominicana",Ahora TV
+#EXTINF:-1 tvg-id="" tvg-name="Ahora TV" tvg-chno="22" tvg-logo="https://tvabierta.net/003.png" group-title="🇩🇴 República Dominicana",Ahora TV
 #EXTGRP:🇩🇴 República Dominicana
 https://stream.haislin.com/ahoratv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Supercanal" tvg-chno="27" tvg-logo="https://tvabierta.net/supercanal.png" group-title="🇩🇴 República Dominicana",Supercanal
+#EXTINF:-1 tvg-id="" tvg-name="Makaoradio" tvg-chno="23" tvg-logo="https://tvabierta.net/026.png" group-title="🇩🇴 República Dominicana",Makaoradio
+#EXTGRP:🇩🇴 República Dominicana
+https://live.obslivestream.com/makaomux/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Supercanal" tvg-chno="24" tvg-logo="https://tvabierta.net/supercanal.png" group-title="🇩🇴 República Dominicana",Supercanal
 #EXTGRP:🇩🇴 República Dominicana
 https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Telecibao" tvg-chno="28" tvg-logo="https://tvabierta.net/telecibao.png" group-title="🇩🇴 República Dominicana",Telecibao
+#EXTINF:-1 tvg-id="" tvg-name="RNN" tvg-chno="25" tvg-logo="https://tvabierta.net/027.png" group-title="🇩🇴 República Dominicana",RNN
+#EXTGRP:🇩🇴 República Dominicana
+https://live.obitv.com.do/canal27.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telecibao" tvg-chno="26" tvg-logo="https://tvabierta.net/telecibao.png" group-title="🇩🇴 República Dominicana",Telecibao
 #EXTGRP:🇩🇴 República Dominicana
 https://edge.essastream.com/telecibaotv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="El Seis" tvg-chno="29" tvg-logo="https://tvabierta.net/elseis.png" group-title="🇩🇴 República Dominicana",El Seis
+#EXTINF:-1 tvg-id="" tvg-name="El Seis" tvg-chno="27" tvg-logo="https://tvabierta.net/elseis.png" group-title="🇩🇴 República Dominicana",El Seis
 #EXTGRP:🇩🇴 República Dominicana
 https://stream.elseis.do/canal6/live_480.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Ctt 49" tvg-chno="30" tvg-logo="https://tvabierta.net/ctt.png" group-title="🇩🇴 República Dominicana",Ctt 49
+#EXTINF:-1 tvg-id="" tvg-name="Ctt 49" tvg-chno="28" tvg-logo="https://tvabierta.net/ctt.png" group-title="🇩🇴 República Dominicana",Ctt 49
 #EXTGRP:🇩🇴 República Dominicana
 https://cdnfox.hostlagarto.com/cct49/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bajo Techo TV" tvg-chno="31" tvg-logo="https://tvabierta.net/bajotechotv.png" group-title="🇩🇴 República Dominicana",Bajo Techo TV
+#EXTINF:-1 tvg-id="" tvg-name="Teleuniverso" tvg-chno="29" tvg-logo="https://tvabierta.net/029.png" group-title="🇩🇴 República Dominicana",Teleuniverso
+#EXTGRP:🇩🇴 República Dominicana
+https://tvabierta.net/dm/xaio352.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bajo Techo TV" tvg-chno="30" tvg-logo="https://tvabierta.net/bajotechotv.png" group-title="🇩🇴 República Dominicana",Bajo Techo TV
 #EXTGRP:🇩🇴 República Dominicana
 https://cdnfox.hostlagarto.com/bajotechotv/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="En Televisión" tvg-chno="31" tvg-logo="https://tvabierta.net/entelevision.png" group-title="🇩🇴 República Dominicana",En Televisión
+#EXTGRP:🇩🇴 República Dominicana
+https://stream.haislin.com/entelevision/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Punta Cana TV" tvg-chno="32" tvg-logo="https://tvabierta.net/puntacanatv.png" group-title="🇩🇴 República Dominicana",Punta Cana TV
 #EXTGRP:🇩🇴 República Dominicana
 https://cdnfox.hostlagarto.com/puntacanatv/index.m3u8

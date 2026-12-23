@@ -284,15 +284,15 @@ https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Noticiassin" tvg-chno="98" tvg-logo="https://tvabierta.net/noticiassin.jpg" group-title="🇩🇴 República Dominicana",Noticiassin
 #EXTGRP:🇩🇴 República Dominicana
 https://hls.tvabierta.net/hls/noticiassin.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Micanal" tvg-chno="729" tvg-logo="https://tvabierta.net/micanal.png" group-title="🇩🇴 República Dominicana",Micanal
+#EXTINF:-1 tvg-id="" tvg-name="Micanal" tvg-chno="728" tvg-logo="https://tvabierta.net/micanal.png" group-title="🇩🇴 República Dominicana",Micanal
 #EXTGRP:🇩🇴 República Dominicana
 https://cdn-go.micable.com.do/socio/EnyuvGhdUObPZB2X51siZqZ7K5uP/micanal/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Portaldigital TV" tvg-chno="730" tvg-logo="" group-title="🇩🇴 República Dominicana",Portaldigital TV
+#EXTINF:-1 tvg-id="" tvg-name="Portaldigital TV" tvg-chno="729" tvg-logo="" group-title="🇩🇴 República Dominicana",Portaldigital TV
 #EXTGRP:🇩🇴 República Dominicana
 https://edge.essastream.com/portaldigital/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Hispanic" tvg-chno="731" tvg-logo="https://tvabierta.net/logos/managed/tvhispanic.jpg" group-title="🇩🇴 República Dominicana",TV Hispanic
+#EXTINF:-1 tvg-id="" tvg-name="TV Hispanic" tvg-chno="730" tvg-logo="https://tvabierta.net/logos/managed/tvhispanic.jpg" group-title="🇩🇴 República Dominicana",TV Hispanic
 #EXTGRP:🇩🇴 República Dominicana
 https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Telefuturo" tvg-chno="733" tvg-logo="" group-title="🇩🇴 República Dominicana",Telefuturo
+#EXTINF:-1 tvg-id="" tvg-name="Telefuturo" tvg-chno="732" tvg-logo="" group-title="🇩🇴 República Dominicana",Telefuturo
 #EXTGRP:🇩🇴 República Dominicana
 https://tvabierta.net/dm/x9imtbq.m3u8

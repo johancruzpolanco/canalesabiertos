@@ -1,45 +1,45 @@
 # 📺 Canales disponibles
 
-**Total:** 734 canales en 28 categorías  
-**Actualizado:** 2026-12-23 22:33 UTC  
+**Total:** 699 canales en 28 categorías  
+**Actualizado:** 2026-12-24 04:51 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 99 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 29 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
-| 📰 Noticias | 29 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
-| ⚽ Deportes | 34 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
+| 🇩🇴 República Dominicana | 95 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🌎 Hispanos | 26 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 📰 Noticias | 28 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
+| ⚽ Deportes | 27 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 12 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
-| 🧒 Infantil | 14 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
+| 🧒 Infantil | 13 | [`infantil.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/infantil.m3u) |
 | ✝️ Cristianos | 24 | [`cristianos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/cristianos.m3u) |
-| 📈 Trading y Finanzas | 8 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
+| 📈 Trading y Finanzas | 7 | [`trading-y-finanzas.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/trading-y-finanzas.m3u) |
 | 🇦🇷 Argentina | 17 | [`argentina.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/argentina.m3u) |
 | 🇦🇼 Aruba | 2 | [`aruba.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/aruba.m3u) |
 | 🇧🇴 Bolivia | 5 | [`bolivia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/bolivia.m3u) |
 | 🇨🇦 Canadá | 2 | [`canada.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/canada.m3u) |
-| 🇨🇱 Chile | 13 | [`chile.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/chile.m3u) |
-| 🇨🇴 Colombia | 12 | [`colombia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/colombia.m3u) |
-| 🇨🇷 Costa Rica | 4 | [`costa-rica.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/costa-rica.m3u) |
-| 🇪🇨 Ecuador | 5 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
+| 🇨🇱 Chile | 10 | [`chile.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/chile.m3u) |
+| 🇨🇴 Colombia | 11 | [`colombia.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/colombia.m3u) |
+| 🇨🇷 Costa Rica | 3 | [`costa-rica.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/costa-rica.m3u) |
+| 🇪🇨 Ecuador | 4 | [`ecuador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/ecuador.m3u) |
 | 🇸🇻 El Salvador | 2 | [`el-salvador.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/el-salvador.m3u) |
-| 🇪🇸 España | 12 | [`espana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/espana.m3u) |
-| 🇺🇸 Estados Unidos | 159 | [`estados-unidos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/estados-unidos.m3u) |
+| 🇪🇸 España | 10 | [`espana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/espana.m3u) |
+| 🇺🇸 Estados Unidos | 156 | [`estados-unidos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/estados-unidos.m3u) |
 | 🇬🇹 Guatemala | 14 | [`guatemala.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/guatemala.m3u) |
 | 🇭🇳 Honduras | 6 | [`honduras.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/honduras.m3u) |
 | 🇯🇵 Japón | 2 | [`japon.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/japon.m3u) |
 | 🇲🇽 México | 14 | [`mexico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/mexico.m3u) |
-| 🇵🇦 Panamá | 2 | [`panama.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/panama.m3u) |
+| 🇵🇦 Panamá | 1 | [`panama.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/panama.m3u) |
 | 🇵🇪 Perú | 6 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
-| 🇻🇪 Venezuela | 9 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 192 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 🇻🇪 Venezuela | 8 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
+| 📺 Otros | 187 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (99 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (95 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -72,7 +72,6 @@
 - En Televisión
 - Punta Cana TV
 - Zol
-- Super7
 - Telemetro
 - Telenord 10
 - CDN Deportes
@@ -122,28 +121,25 @@
 - Siembra TV
 - Miturno TV
 - Cdnradio
-- Vision Globaltv
 - Elviviente
 - Elreportero
 - Ecovision
 - Daja TV
-- Makina TV
 - Teledominicana
 - Onda TV
 - Tvs
 - El Puerto TV
-- Tvh
 - Adoram
 - Cibaena TV
-- Noticiassin
 - Micanal
 - Portaldigital TV
 - TV Hispanic
 - Telefuturo
+- Rumba
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (29 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (26 canales)</summary>
 
 - CNN en Español
 - Euronews
@@ -152,9 +148,6 @@
 - Hope
 - Kanald
 - T 31
-- Ntn 24
-- Telemundo PR
-- Telemundo Noreste
 - Dwe
 - Estrella News
 - Enlace
@@ -173,13 +166,12 @@
 - Mastalk
 - Mega. TV
 - Las Estrellas
-- Lasestrellas
+- Ntn 24
 
 </details>
 
-<details><summary><b>📰 Noticias</b> (29 canales)</summary>
+<details><summary><b>📰 Noticias</b> (28 canales)</summary>
 
-- Abcnews
 - CNN
 - Euronewsen
 - Foxnews
@@ -211,26 +203,20 @@
 
 </details>
 
-<details><summary><b>⚽ Deportes</b> (34 canales)</summary>
+<details><summary><b>⚽ Deportes</b> (27 canales)</summary>
 
 - Nica 4
-- Wapa
-- Baseballahora
 - Mlb Playback
 - Red Bull TV
 - MPATV
 - WaypointTV
-- ColimdoTV
 - Tgn
 - FITE 24/7
 - Extreme+
 - Sports First
 - Wild TV
 - Surfing
-- Televen
 - Bein
-- Beinxtra
-- Fuel TV
 - Swerve Combat
 - Speed Sport
 - Outdoor America
@@ -244,7 +230,6 @@
 - Itvdeportes
 - Unbeaten
 - NBC Sports
-- Cbssportsgonzalo
 - Deportestvc
 - Nicasports
 
@@ -267,7 +252,7 @@
 
 </details>
 
-<details><summary><b>🧒 Infantil</b> (14 canales)</summary>
+<details><summary><b>🧒 Infantil</b> (13 canales)</summary>
 
 - Bpskids
 - Extrema Kids
@@ -281,7 +266,6 @@
 - Zoomoo
 - Toongoodles 2
 - Knowledge
-- Cbc Kids
 - Cartoons
 
 </details>
@@ -315,12 +299,11 @@
 
 </details>
 
-<details><summary><b>📈 Trading y Finanzas</b> (8 canales)</summary>
+<details><summary><b>📈 Trading y Finanzas</b> (7 canales)</summary>
 
 - Bloomberg
 - Cnbc
 - B
-- Bloomberg Yt
 - Negocios
 - Finance.yahoo
 - Foxbusiness
@@ -374,7 +357,7 @@
 
 </details>
 
-<details><summary><b>🇨🇱 Chile</b> (13 canales)</summary>
+<details><summary><b>🇨🇱 Chile</b> (10 canales)</summary>
 
 - Bio Bio TV
 - 13 T
@@ -382,23 +365,19 @@
 - Vconline
 - Quellon
 - Adntv
-- ConcepcionTV
 - io-Bio Television
-- Aysen TV
 - Atacamanoticias
 - 15.1 BPB
 - Uniteve
-- Meganoticias
 
 </details>
 
-<details><summary><b>🇨🇴 Colombia</b> (12 canales)</summary>
+<details><summary><b>🇨🇴 Colombia</b> (11 canales)</summary>
 
 - Cali TV
 - Canal Cine Dios
 - CMB
 - Caracol Internacional
-- Canalcapital
 - Cnctulua
 - Canal 8 TV+
 - Blu Radio
@@ -409,18 +388,16 @@
 
 </details>
 
-<details><summary><b>🇨🇷 Costa Rica</b> (4 canales)</summary>
+<details><summary><b>🇨🇷 Costa Rica</b> (3 canales)</summary>
 
-- Sinart
 - Turrialba Digital
 - Tvsur
 - Canal 8
 
 </details>
 
-<details><summary><b>🇪🇨 Ecuador</b> (5 canales)</summary>
+<details><summary><b>🇪🇨 Ecuador</b> (4 canales)</summary>
 
-- Teleamazonas
 - Ecuador TV
 - Ecuavisa 2
 - Ecuavisa 1
@@ -435,11 +412,10 @@
 
 </details>
 
-<details><summary><b>🇪🇸 España</b> (12 canales)</summary>
+<details><summary><b>🇪🇸 España</b> (10 canales)</summary>
 
 - La 1
 - Canal Málaga
-- CMM
 - Cordoba TV
 - Alcarriatv
 - AragonTV
@@ -447,12 +423,11 @@
 - Star TVE
 - TVE Internacional America
 - Mijas 3.40
-- Alacanti TV
 - Tele Elx
 
 </details>
 
-<details><summary><b>🇺🇸 Estados Unidos</b> (159 canales)</summary>
+<details><summary><b>🇺🇸 Estados Unidos</b> (156 canales)</summary>
 
 - Game Show Network
 - Stories By AMC
@@ -570,7 +545,6 @@
 - FOX 17 West Michigan
 - KERO 23 News Bakersfield
 - Very Oklahoma By KOCO
-- FOX 4 Ft Myers
 - KXXV 25 News Waco
 - Very Kansas City By KMBC/KCWE
 - KRIS6 News Corpus Christi
@@ -607,8 +581,6 @@
 - KVIA ABC-7 News El Paso TX
 - KIFI ABC Local News 8 Idaho Falls ID
 - KTVZ News Bend OR
-- KOTV News On 6 Tulsa OK
-- OK-Oklahoma City | News 9 (KWTV)
 - 9&10 News Northern Michigan
 - WCCA 194 Worcester MA
 - Thelonestar
@@ -672,9 +644,8 @@
 
 </details>
 
-<details><summary><b>🇵🇦 Panamá</b> (2 canales)</summary>
+<details><summary><b>🇵🇦 Panamá</b> (1 canales)</summary>
 
-- Corazon TV
 - Cosmos TV
 
 </details>
@@ -702,7 +673,7 @@
 
 </details>
 
-<details><summary><b>🇻🇪 Venezuela</b> (9 canales)</summary>
+<details><summary><b>🇻🇪 Venezuela</b> (8 canales)</summary>
 
 - Promar TV
 - Globovision
@@ -710,13 +681,12 @@
 - Venevision
 - Tlt
 - 21 Tachira
-- Bta
 - Catatumbo TV
 - Vepaco TV
 
 </details>
 
-<details><summary><b>📺 Otros</b> (192 canales)</summary>
+<details><summary><b>📺 Otros</b> (187 canales)</summary>
 
 - TVE
 - 654 | TV Nordestina
@@ -745,7 +715,6 @@
 - 545 | Rede Mundo TV
 - 544 | TV Aracati
 - 556 | TV Reconcavo
-- CBC Heartland
 - Agrotendencia
 - Lxhome
 - Cocinafamiliar
@@ -809,7 +778,6 @@
 - WJAX (CBS) News 47 Jacksonville FL
 - FailArmy
 - WXMI FOX17 News West Michigan
-- WFTX FOX4 News Ft Myers
 - KXXV 25 News Waco
 - KRIS6 News Corpus Christi
 - KMGH Denver 7 News
@@ -866,8 +834,6 @@
 - KVIA ABC-7 News El Paso TX
 - Locked On NFL
 - Locked On College Sports
-- KOTV News On 6 Tulsa OK
-- KWTV News 9 Oklahoma City OK
 - Dog Whisperer
 - Energytvmusic
 - @k-music
@@ -906,7 +872,6 @@
 - Stingray Today's KPOP
 - 974 Qwest TV
 - 979 SOL MÚSICA
-- Mayimbe TV
 - Teleritmo
 - Bandamax
 - Showtime TV

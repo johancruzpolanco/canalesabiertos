@@ -1,15 +1,15 @@
 # 📺 Canales disponibles
 
-**Total:** 699 canales en 28 categorías  
-**Actualizado:** 2026-12-24 13:13 UTC  
+**Total:** 696 canales en 28 categorías  
+**Actualizado:** 2026-12-24 22:28 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
 
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
-| 🇩🇴 República Dominicana | 95 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 26 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 🇩🇴 República Dominicana | 94 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
+| 🌎 Hispanos | 25 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 28 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 27 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 12 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
@@ -35,11 +35,11 @@
 | 🇵🇪 Perú | 6 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
 | 🇻🇪 Venezuela | 8 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 187 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 📺 Otros | 186 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
-<details><summary><b>🇩🇴 República Dominicana</b> (95 canales)</summary>
+<details><summary><b>🇩🇴 República Dominicana</b> (94 canales)</summary>
 
 - Misionel TV
 - RTVD
@@ -67,7 +67,6 @@
 - Telecibao
 - El Seis
 - Ctt 49
-- Teleuniverso
 - Bajo Techo TV
 - En Televisión
 - Punta Cana TV
@@ -139,7 +138,7 @@
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (26 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (25 canales)</summary>
 
 - CNN en Español
 - Euronews
@@ -153,7 +152,6 @@
 - Enlace
 - Estrellatv
 - Univisión
-- Univision Chicago
 - F 24 E
 - Americateve
 - EJTV
@@ -686,7 +684,7 @@
 
 </details>
 
-<details><summary><b>📺 Otros</b> (187 canales)</summary>
+<details><summary><b>📺 Otros</b> (186 canales)</summary>
 
 - TVE
 - 654 | TV Nordestina
@@ -696,7 +694,6 @@
 - 588 | Yeeaah TV
 - 580 | Com Brasil
 - 640 | TV Amplitude
-- 612 | Adesso TV
 - 630 | TV Zoom
 - 652 | Rede NGT
 - 614 | VRT Channel

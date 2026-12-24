@@ -1,4 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Cosmos TV" tvg-chno="500" tvg-logo="https://tvabierta.net/cosmostv.jpeg" group-title="🇵🇦 Panamá",Cosmos TV
+#EXTINF:-1 tvg-id="" tvg-name="Cosmos TV" tvg-chno="497" tvg-logo="https://tvabierta.net/cosmostv.jpeg" group-title="🇵🇦 Panamá",Cosmos TV
 #EXTGRP:🇵🇦 Panamá
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8

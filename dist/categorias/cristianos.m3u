@@ -68,6 +68,6 @@ https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hischannel" tvg-chno="172" tvg-logo="https://tvabierta.net/hischannel.png" group-title="✝️ Cristianos",Hischannel
 #EXTGRP:✝️ Cristianos
 https://www1.hischannel.com/liveedge/smil:hls.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Manhattanchurch TV" tvg-chno="694" tvg-logo="https://admin.mcoctv.us/logo" group-title="✝️ Cristianos",Manhattanchurch TV
+#EXTINF:-1 tvg-id="" tvg-name="Manhattanchurch TV" tvg-chno="692" tvg-logo="https://admin.mcoctv.us/logo" group-title="✝️ Cristianos",Manhattanchurch TV
 #EXTGRP:✝️ Cristianos
 https://admin.mcoctv.us/hls/stream.m3u8

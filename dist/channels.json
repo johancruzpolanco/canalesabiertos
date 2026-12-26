@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-25 22:28 UTC",
+  "generado": "2026-12-26 04:35 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 694,
-  "hash": "cc9e33a097bf2a5b648b1320d4b94b045e3c18b206a18123c4663150a3eacf16",
+  "hash": "3cc0b2fd0f6f8eaa9a92e9b72db8407e8bb3ffd7fbce177bb58bbc209f53174a",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -147,14 +147,14 @@
   ],
   "canales": [
     {
-      "id": "misioneltv-bd733dff",
+      "id": "misioneltv-e9fec603",
       "numero": 3,
       "nombre": "Misionel TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/002.png",
-      "url": "https://live.tvabierta.net/static/streaming-playlists/hls/8d575ff9-9d00-43a4-8b21-b2eeff71e3c2/master.m3u8",
+      "url": "https://hls.tvabierta.net/hls/misioneltv.m3u8",
       "tvg_id": "",
       "slug": "misionel-tv"
     },
@@ -303,14 +303,14 @@
       "slug": "canal-19"
     },
     {
-      "id": "tvluz-6db43bc6",
+      "id": "tvluz-63bb0d91",
       "numero": 16,
       "nombre": "TV Luz",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/017.png",
-      "url": "https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8",
+      "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
       "tvg_id": "",
       "slug": "tv-luz"
     },

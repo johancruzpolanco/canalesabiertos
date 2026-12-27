@@ -686,6 +686,9 @@ https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Elfinanciero" tvg-chno="97" tvg-logo="https://tvabierta.net/elfinanciero.png" group-title="📈 Trading y Finanzas",Elfinanciero
 #EXTGRP:📈 Trading y Finanzas
 https://d19vc4shchm9pr.cloudfront.net/out/v1/a67ad47be66f4c3ea4a14c8f22984fa7/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bbcnews" tvg-chno="695" tvg-logo="https://tvabierta.net/bbcnews.png" group-title="📈 Trading y Finanzas",Bbcnews
+#EXTGRP:📈 Trading y Finanzas
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cn 247" tvg-chno="98" tvg-logo="https://tvabierta.net/cn247.png" group-title="🇦🇷 Argentina",Cn 247
 #EXTGRP:🇦🇷 Argentina
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8

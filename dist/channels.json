@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-27 12:39 UTC",
+  "generado": "2026-12-27 21:52 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
-  "total": 694,
-  "hash": "3cc0b2fd0f6f8eaa9a92e9b72db8407e8bb3ffd7fbce177bb58bbc209f53174a",
+  "total": 695,
+  "hash": "12b3be576efea1e9c5d77b3b558a9a9f16ab744f3a39ed888ea2066070788fee",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -41,7 +41,7 @@
     },
     {
       "nombre": "📈 Trading y Finanzas",
-      "canales": 7,
+      "canales": 8,
       "archivo": "categorias/trading-y-finanzas.m3u"
     },
     {
@@ -2893,6 +2893,18 @@
       "url": "https://d19vc4shchm9pr.cloudfront.net/out/v1/a67ad47be66f4c3ea4a14c8f22984fa7/index.m3u8",
       "tvg_id": "",
       "slug": "elfinanciero"
+    },
+    {
+      "id": "bbcnews-397ac23b",
+      "numero": 695,
+      "nombre": "Bbcnews",
+      "categoria": "📈 Trading y Finanzas",
+      "categoria_codigo": "TRADING",
+      "categoria_orden": 80,
+      "logo": "https://tvabierta.net/bbcnews.png",
+      "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8",
+      "tvg_id": "",
+      "slug": "bbcnews"
     },
     {
       "id": "cn247-2e23d344",

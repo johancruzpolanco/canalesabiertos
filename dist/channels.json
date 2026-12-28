@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-27 21:52 UTC",
+  "generado": "2026-12-28 04:46 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 695,
-  "hash": "12b3be576efea1e9c5d77b3b558a9a9f16ab744f3a39ed888ea2066070788fee",
+  "hash": "5b1287598c664384f0f2f4b16898baff76453faeb92415bede86ff1812b0b42a",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -147,14 +147,14 @@
   ],
   "canales": [
     {
-      "id": "misioneltv-e9fec603",
+      "id": "misioneltv-16cb213b",
       "numero": 3,
       "nombre": "Misionel TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/002.png",
-      "url": "https://hls.tvabierta.net/hls/misioneltv.m3u8",
+      "url": "https://hls.tvabierta.net/abr/misioneltv.m3u8",
       "tvg_id": "",
       "slug": "misionel-tv"
     },

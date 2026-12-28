@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="Misionel TV" tvg-chno="3" tvg-logo="https://tvabierta.net/002.png" group-title="🇩🇴 República Dominicana",Misionel TV
 #EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/abr/misioneltv.m3u8
+https://tvabierta.net/hls/misioneltv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RTVD" tvg-chno="4" tvg-logo="https://tvabierta.net/004.png" group-title="🇩🇴 República Dominicana",RTVD
 #EXTGRP:🇩🇴 República Dominicana
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8

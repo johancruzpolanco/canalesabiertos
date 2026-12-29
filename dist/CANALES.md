@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
 **Total:** 696 canales en 28 categorías  
-**Actualizado:** 2026-12-29 01:28 UTC  
+**Actualizado:** 2026-12-29 14:31 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
@@ -88,7 +88,6 @@
 - Manaclar TV
 - Pulso Visión
 - Televisiondeleste
-- Radio 67 TV
 - Canal DTV Latino
 - Senal Digital
 - Visionndv
@@ -130,6 +129,7 @@
 - El Puerto TV
 - Adoram
 - Cibaena TV
+- Espadavision
 - Micanal
 - Portaldigital TV
 - TV Hispanic

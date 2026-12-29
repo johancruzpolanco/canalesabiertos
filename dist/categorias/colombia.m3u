@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="Cali TV" tvg-chno="82" tvg-logo="https://tvabierta.net/calitv.png" group-title="🇨🇴 Colombia",Cali TV
+#EXTINF:-1 tvg-id="" tvg-name="Cali TV" tvg-chno="81" tvg-logo="https://tvabierta.net/calitv.png" group-title="🇨🇴 Colombia",Cali TV
 #EXTGRP:🇨🇴 Colombia
 http://vbox.cehis.net/live-calitv/calitv1/.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Canal Cine Dios" tvg-chno="183" tvg-logo="https://tvabierta.net/cinecondios.png" group-title="🇨🇴 Colombia",Canal Cine Dios

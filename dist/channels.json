@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-29 01:28 UTC",
+  "generado": "2026-12-29 14:31 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 696,
-  "hash": "101fe4b900cfb47c338da4e986afbf4f7aa117164fe4df07a1ba39ac16e5925c",
+  "hash": "9d27f5a0740014db08dea8ccbe02dc2741d4802e25524089d84cde17a80e570a",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -214,7 +214,7 @@
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/008.png",
-      "url": "https://tvabierta.net/dm/x9hvyy0.m3u8?quality=480",
+      "url": "https://tvabierta.net/dm/x9hvyy0.m3u8",
       "tvg_id": "",
       "slug": "telemedios"
     },
@@ -226,7 +226,7 @@
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/009.png",
-      "url": "https://tvabierta.net/dm/x7gy059.m3u8?quality=480",
+      "url": "https://tvabierta.net/dm/x7gy059.m3u8",
       "tvg_id": "",
       "slug": "colorvision"
     },
@@ -502,7 +502,7 @@
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/zol.png",
-      "url": "https://tvabierta.net/dm/x9ijobo.m3u8?quality=480",
+      "url": "https://tvabierta.net/dm/x9ijobo.m3u8",
       "tvg_id": "",
       "slug": "zol"
     },
@@ -538,7 +538,7 @@
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://i.imgur.com/edOXXr0.png",
-      "url": "https://tvabierta.net/dm/xar1qcu.m3u8?quality=480",
+      "url": "https://tvabierta.net/dm/xar1qcu.m3u8",
       "tvg_id": "",
       "slug": "cdn-deportes"
     },
@@ -550,7 +550,7 @@
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/037.png",
-      "url": "https://tvabierta.net/dm/xb1ndqm.m3u8?quality=480",
+      "url": "https://tvabierta.net/dm/xb1ndqm.m3u8",
       "tvg_id": "",
       "slug": "cdn-37"
     },
@@ -711,20 +711,8 @@
       "slug": "televisiondeleste"
     },
     {
-      "id": "radio67tv-12e0fc1c",
-      "numero": 50,
-      "nombre": "Radio 67 TV",
-      "categoria": "🇩🇴 República Dominicana",
-      "categoria_codigo": "RD",
-      "categoria_orden": 10,
-      "logo": "https://tvabierta.net/radio67tv.jpg",
-      "url": "https://radio67tv.tvabierta.net/hls/stream.m3u8",
-      "tvg_id": "",
-      "slug": "radio-67-tv"
-    },
-    {
       "id": "canaldtvlatino-8c48c5ae",
-      "numero": 51,
+      "numero": 50,
       "nombre": "Canal DTV Latino",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -736,7 +724,7 @@
     },
     {
       "id": "senal-digital-4486df36",
-      "numero": 52,
+      "numero": 51,
       "nombre": "Senal Digital",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -748,7 +736,7 @@
     },
     {
       "id": "visionndv-09739083",
-      "numero": 53,
+      "numero": 52,
       "nombre": "Visionndv",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -760,7 +748,7 @@
     },
     {
       "id": "eliaspinatv-7d6b4478",
-      "numero": 54,
+      "numero": 53,
       "nombre": "Eliaspiña TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -772,7 +760,7 @@
     },
     {
       "id": "boreal-ed647b00",
-      "numero": 55,
+      "numero": 54,
       "nombre": "Boreal",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -784,7 +772,7 @@
     },
     {
       "id": "altantotv-c2eaa6dd",
-      "numero": 56,
+      "numero": 55,
       "nombre": "Altanto TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -796,7 +784,7 @@
     },
     {
       "id": "telecontacto-524c8f8e",
-      "numero": 57,
+      "numero": 56,
       "nombre": "Telecontacto",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -808,7 +796,7 @@
     },
     {
       "id": "microvision-e7ef1dad",
-      "numero": 58,
+      "numero": 57,
       "nombre": "Microvisión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -820,7 +808,7 @@
     },
     {
       "id": "readytelevision-826cb618",
-      "numero": 59,
+      "numero": 58,
       "nombre": "Ready Television",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -832,7 +820,7 @@
     },
     {
       "id": "vallevision-c0093d5e",
-      "numero": 60,
+      "numero": 59,
       "nombre": "Vallevisión",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -844,7 +832,7 @@
     },
     {
       "id": "romanatv-d56bd76f",
-      "numero": 61,
+      "numero": 60,
       "nombre": "Romana TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -856,7 +844,7 @@
     },
     {
       "id": "tvo-be28d6ca",
-      "numero": 62,
+      "numero": 61,
       "nombre": "TVO",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -868,7 +856,7 @@
     },
     {
       "id": "vegateve-1c248a52",
-      "numero": 63,
+      "numero": 62,
       "nombre": "Vega Teve",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -880,7 +868,7 @@
     },
     {
       "id": "telenovisa-7f33ab1a",
-      "numero": 64,
+      "numero": 63,
       "nombre": "Telenovisa",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -892,7 +880,7 @@
     },
     {
       "id": "tvplata-bcd543f6",
-      "numero": 65,
+      "numero": 64,
       "nombre": "TV Plata",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -904,7 +892,7 @@
     },
     {
       "id": "tvquisqueya-c9ec80cf",
-      "numero": 66,
+      "numero": 65,
       "nombre": "TV Quisqueya",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -916,7 +904,7 @@
     },
     {
       "id": "ametv-7cee7b61",
-      "numero": 67,
+      "numero": 66,
       "nombre": "Ametv",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -928,7 +916,7 @@
     },
     {
       "id": "alegretvrd-a4de79b5",
-      "numero": 68,
+      "numero": 67,
       "nombre": "Alegretvrd",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -940,7 +928,7 @@
     },
     {
       "id": "palmartv-e9ffecde",
-      "numero": 69,
+      "numero": 68,
       "nombre": "Palmar TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -952,7 +940,7 @@
     },
     {
       "id": "hilandofino-0d15e51e",
-      "numero": 70,
+      "numero": 69,
       "nombre": "Hilandofino",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -964,7 +952,7 @@
     },
     {
       "id": "nexxotv-c4e5cacc",
-      "numero": 71,
+      "numero": 70,
       "nombre": "Nexxo TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -976,7 +964,7 @@
     },
     {
       "id": "guaymatetv-6e534d56",
-      "numero": 72,
+      "numero": 71,
       "nombre": "Guaymate TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -988,7 +976,7 @@
     },
     {
       "id": "miavision-c8dbd897",
-      "numero": 73,
+      "numero": 72,
       "nombre": "Miavision",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1000,7 +988,7 @@
     },
     {
       "id": "lvm-37eb9be2",
-      "numero": 74,
+      "numero": 73,
       "nombre": "LVM",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1012,7 +1000,7 @@
     },
     {
       "id": "televidard-837cb777",
-      "numero": 75,
+      "numero": 74,
       "nombre": "Televidard",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1024,7 +1012,7 @@
     },
     {
       "id": "cvvision-f86bc95d",
-      "numero": 76,
+      "numero": 75,
       "nombre": "Cvvision",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1036,7 +1024,7 @@
     },
     {
       "id": "aleluyatv-d7255503",
-      "numero": 77,
+      "numero": 76,
       "nombre": "Aleluya TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1048,7 +1036,7 @@
     },
     {
       "id": "laruta-3e19e36d",
-      "numero": 78,
+      "numero": 77,
       "nombre": "Laruta",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1060,7 +1048,7 @@
     },
     {
       "id": "siembratv-0dbcfdb6",
-      "numero": 79,
+      "numero": 78,
       "nombre": "Siembra TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1072,7 +1060,7 @@
     },
     {
       "id": "miturnotv-18228bb9",
-      "numero": 80,
+      "numero": 79,
       "nombre": "Miturno TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1084,7 +1072,7 @@
     },
     {
       "id": "cdnradio-74adf6b6",
-      "numero": 81,
+      "numero": 80,
       "nombre": "Cdnradio",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1096,7 +1084,7 @@
     },
     {
       "id": "elviviente-8765bf84",
-      "numero": 83,
+      "numero": 82,
       "nombre": "Elviviente",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1108,7 +1096,7 @@
     },
     {
       "id": "elreportero-2d6f4d1b",
-      "numero": 84,
+      "numero": 83,
       "nombre": "Elreportero",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1120,7 +1108,7 @@
     },
     {
       "id": "ecovision-c7f5d080",
-      "numero": 85,
+      "numero": 84,
       "nombre": "Ecovision",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1132,7 +1120,7 @@
     },
     {
       "id": "dajatv-28be1fcb",
-      "numero": 86,
+      "numero": 85,
       "nombre": "Daja TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1144,7 +1132,7 @@
     },
     {
       "id": "teledominicana-1e201597",
-      "numero": 87,
+      "numero": 86,
       "nombre": "Teledominicana",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1156,7 +1144,7 @@
     },
     {
       "id": "ondatv-77aca7e5",
-      "numero": 88,
+      "numero": 87,
       "nombre": "Onda TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1168,7 +1156,7 @@
     },
     {
       "id": "tvs-aeb33e7e",
-      "numero": 89,
+      "numero": 88,
       "nombre": "Tvs",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1180,7 +1168,7 @@
     },
     {
       "id": "elpuertotv-0b2f9d78",
-      "numero": 90,
+      "numero": 89,
       "nombre": "El Puerto TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1192,7 +1180,7 @@
     },
     {
       "id": "adoram-f8f7ccbf",
-      "numero": 91,
+      "numero": 90,
       "nombre": "Adoram",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1204,7 +1192,7 @@
     },
     {
       "id": "cibaenatv-da8d3cad",
-      "numero": 92,
+      "numero": 91,
       "nombre": "Cibaena TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
@@ -1213,6 +1201,18 @@
       "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
       "tvg_id": "",
       "slug": "cibaena-tv"
+    },
+    {
+      "id": "espadavision-e4703307",
+      "numero": 92,
+      "nombre": "Espadavision",
+      "categoria": "🇩🇴 República Dominicana",
+      "categoria_codigo": "RD",
+      "categoria_orden": 10,
+      "logo": "https://tvabierta.net/espadavision.jpg",
+      "url": "https://s.emisoras.tv:8081/espadavision/index.m3u8",
+      "tvg_id": "",
+      "slug": "espadavision"
     },
     {
       "id": "micanal-6031710d",
@@ -3352,7 +3352,7 @@
     },
     {
       "id": "calitv-d6412fb8",
-      "numero": 82,
+      "numero": 81,
       "nombre": "Cali TV",
       "categoria": "🇨🇴 Colombia",
       "categoria_codigo": "CO",

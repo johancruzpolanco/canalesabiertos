@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-28 15:34 UTC",
+  "generado": "2026-12-29 01:28 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
-  "total": 695,
-  "hash": "2119744adc1dbe6bb008114e45e5d45e8f5df892dcbaa83ad27b1598f13e7c1d",
+  "total": 696,
+  "hash": "101fe4b900cfb47c338da4e986afbf4f7aa117164fe4df07a1ba39ac16e5925c",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -11,7 +11,7 @@
     },
     {
       "nombre": "🌎 Hispanos",
-      "canales": 24,
+      "canales": 25,
       "archivo": "categorias/hispanos.m3u"
     },
     {
@@ -303,14 +303,14 @@
       "slug": "canal-19"
     },
     {
-      "id": "tvluz-63bb0d91",
+      "id": "tvluz-3446c844",
       "numero": 16,
       "nombre": "TV Luz",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/017.png",
-      "url": "https://hls.tvabierta.net/hls/tvluz.m3u8",
+      "url": "https://tvabierta.net/hls/tvluz.m3u8",
       "tvg_id": "",
       "slug": "tv-luz"
     },
@@ -1561,6 +1561,18 @@
       "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
       "tvg_id": "",
       "slug": "ntn-24"
+    },
+    {
+      "id": "cvi-c5110df2",
+      "numero": 696,
+      "nombre": "Cvi",
+      "categoria": "🌎 Hispanos",
+      "categoria_codigo": "HISPANOS",
+      "categoria_orden": 20,
+      "logo": "https://tvabierta.net/cvi.png",
+      "url": "https://tvabierta.net/hls/cvi.m3u8",
+      "tvg_id": "",
+      "slug": "cvi"
     },
     {
       "id": "cnn-b45702e4",

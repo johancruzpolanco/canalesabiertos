@@ -40,7 +40,7 @@ https://stream.haislin.com/14tv/index.m3u8
 https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Luz" tvg-chno="16" tvg-logo="https://tvabierta.net/017.png" group-title="🇩🇴 República Dominicana",TV Luz
 #EXTGRP:🇩🇴 República Dominicana
-https://hls.tvabierta.net/hls/tvluz.m3u8
+https://tvabierta.net/hls/tvluz.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Multivisión" tvg-chno="17" tvg-logo="https://tvabierta.net/022.png" group-title="🇩🇴 República Dominicana",Multivisión
 #EXTGRP:🇩🇴 República Dominicana
 https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/chunks.m3u8
@@ -353,6 +353,9 @@ https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ntn 24" tvg-chno="694" tvg-logo="https://tvabierta.net/ntn24.png" group-title="🌎 Hispanos",Ntn 24
 #EXTGRP:🌎 Hispanos
 https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cvi" tvg-chno="696" tvg-logo="https://tvabierta.net/cvi.png" group-title="🌎 Hispanos",Cvi
+#EXTGRP:🌎 Hispanos
+https://tvabierta.net/hls/cvi.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CNN" tvg-chno="467" tvg-logo="https://tvabierta.net/cnne.png" group-title="📰 Noticias",CNN
 #EXTGRP:📰 Noticias
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8

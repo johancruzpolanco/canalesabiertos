@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
-**Total:** 695 canales en 28 categorías  
-**Actualizado:** 2026-12-28 15:34 UTC  
+**Total:** 696 canales en 28 categorías  
+**Actualizado:** 2026-12-29 01:28 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
@@ -9,7 +9,7 @@
 | Categoría | Canales | Lista M3U |
 |---|---:|---|
 | 🇩🇴 República Dominicana | 94 | [`republica-dominicana.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/republica-dominicana.m3u) |
-| 🌎 Hispanos | 24 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
+| 🌎 Hispanos | 25 | [`hispanos.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/hispanos.m3u) |
 | 📰 Noticias | 28 | [`noticias.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/noticias.m3u) |
 | ⚽ Deportes | 27 | [`deportes.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/deportes.m3u) |
 | 🎬 Películas y Series | 12 | [`peliculas-y-series.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peliculas-y-series.m3u) |
@@ -138,7 +138,7 @@
 
 </details>
 
-<details><summary><b>🌎 Hispanos</b> (24 canales)</summary>
+<details><summary><b>🌎 Hispanos</b> (25 canales)</summary>
 
 - CNN en Español
 - Euronews
@@ -164,6 +164,7 @@
 - Mega. TV
 - Las Estrellas
 - Ntn 24
+- Cvi
 
 </details>
 

@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
-**Total:** 696 canales en 28 categorías  
-**Actualizado:** 2026-12-29 14:31 UTC  
+**Total:** 697 canales en 28 categorías  
+**Actualizado:** 2026-12-29 23:04 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría
@@ -35,7 +35,7 @@
 | 🇵🇪 Perú | 6 | [`peru.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/peru.m3u) |
 | 🇵🇷 Puerto Rico | 7 | [`puerto-rico.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/puerto-rico.m3u) |
 | 🇻🇪 Venezuela | 8 | [`venezuela.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/venezuela.m3u) |
-| 📺 Otros | 186 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
+| 📺 Otros | 187 | [`otros.m3u`](https://raw.githubusercontent.com/johancruzpolanco/canalesabiertos/main/dist/categorias/otros.m3u) |
 
 ## Detalle
 
@@ -49,21 +49,22 @@
 - Telemedios
 - Colorvisión
 - Xtremo Channel
+- TV Quisqueya
 - Teleunión
 - Telecentro
-- Digital 15
 - 14 TV
+- Digital 15
 - Canal 19
 - TV Luz
-- Multivisión
 - Bellavisión
 - Cielo TV
 - Antena 21
 - Cotubanama TV
+- Multivisión
 - Ahora TV
-- Makaoradio
 - Supercanal
 - RNN
+- Makaoradio
 - Telecibao
 - El Seis
 - Ctt 49
@@ -103,7 +104,6 @@
 - Vega Teve
 - Telenovisa
 - TV Plata
-- TV Quisqueya
 - Ametv
 - Alegretvrd
 - Palmar TV
@@ -684,7 +684,7 @@
 
 </details>
 
-<details><summary><b>📺 Otros</b> (186 canales)</summary>
+<details><summary><b>📺 Otros</b> (187 canales)</summary>
 
 - TVE
 - 654 | TV Nordestina
@@ -872,6 +872,7 @@
 - Teleritmo
 - Bandamax
 - Showtime TV
+- Aion
 
 </details>
 

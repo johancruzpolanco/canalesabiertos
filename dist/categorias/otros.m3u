@@ -557,3 +557,6 @@ https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Showtime TV" tvg-chno="452" tvg-logo="https://tvabierta.net/showtimetv.png" group-title="📺 Otros",Showtime TV
 #EXTGRP:📺 Otros
 https://stmv7.voxtvhd.com.br/showtimetv/showtimetv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aion" tvg-chno="697" tvg-logo="https://i.imgur.com/PwIK5uL.png" group-title="📺 Otros",Aion
+#EXTGRP:📺 Otros
+https://edge.essastream.com/aiontelevision/index.m3u8

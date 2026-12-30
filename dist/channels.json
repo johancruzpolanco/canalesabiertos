@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-30 04:55 UTC",
+  "generado": "2026-12-30 13:39 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 697,
-  "hash": "e2a44414ec290d70dac48789cb850960e75abedc3678be36e78a07dbbe324a61",
+  "hash": "9a93a60b7473995c69ecbf68f34913d835176b767c31d8faf1881f7e15672594",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -159,14 +159,14 @@
       "slug": "misionel-tv"
     },
     {
-      "id": "rtvd-46b81ed2",
+      "id": "rtvd-52416e8b",
       "numero": 4,
       "nombre": "RTVD",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/004.png",
-      "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+      "url": "https://tvabierta.net/hls/004.m3u8",
       "tvg_id": "",
       "slug": "rtvd"
     },

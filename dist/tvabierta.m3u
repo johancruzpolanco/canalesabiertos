@@ -4,7 +4,7 @@
 https://tvabierta.net/hls/misioneltv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RTVD" tvg-chno="4" tvg-logo="https://tvabierta.net/004.png" group-title="🇩🇴 República Dominicana",RTVD
 #EXTGRP:🇩🇴 República Dominicana
-https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
+https://tvabierta.net/hls/004.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telemicro" tvg-chno="5" tvg-logo="https://tvabierta.net/005.png" group-title="🇩🇴 República Dominicana",Telemicro
 #EXTGRP:🇩🇴 República Dominicana
 https://72.251.5.171:8443/live/telemicrocast_1080p/playlist.m3u8

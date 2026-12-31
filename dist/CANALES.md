@@ -1,7 +1,7 @@
 # 📺 Canales disponibles
 
 **Total:** 696 canales en 28 categorías  
-**Actualizado:** 2026-12-31 13:53 UTC  
+**Actualizado:** 2026-12-31 23:08 UTC  
 **Fuente:** `https://tvabierta.net/api/tv/channels.json`
 
 ## Listas por categoría

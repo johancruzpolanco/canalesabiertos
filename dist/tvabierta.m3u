@@ -49,7 +49,7 @@ https://tvabierta.net/hls/tvluz.m3u8
 https://cdnfox.hostlagarto.com/bellavision8hd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cielo TV" tvg-chno="19" tvg-logo="https://tvabierta.net/cielotv.png" group-title="🇩🇴 República Dominicana",Cielo TV
 #EXTGRP:🇩🇴 República Dominicana
-https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
+https://tvabierta.net/hls/cielotv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Antena 21" tvg-chno="20" tvg-logo="https://tvabierta.net/021.png" group-title="🇩🇴 República Dominicana",Antena 21
 #EXTGRP:🇩🇴 República Dominicana
 https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8

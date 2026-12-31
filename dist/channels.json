@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-30 23:25 UTC",
+  "generado": "2026-12-31 04:58 UTC",
   "origen": "https://tvabierta.net/api/tv/channels.json",
   "total": 696,
-  "hash": "2e88c44974f20ba712cc039abd3a0722afb351bc15cbd14627a5709557e9f8a0",
+  "hash": "4861f5c286f929bb15bf9421944d788053dbb69c17611c34c951cb5c0ccca525",
   "categorias": [
     {
       "nombre": "🇩🇴 República Dominicana",
@@ -339,14 +339,14 @@
       "slug": "bellavision"
     },
     {
-      "id": "cielotv-8de7e3cf",
+      "id": "cielotv-7482170c",
       "numero": 19,
       "nombre": "Cielo TV",
       "categoria": "🇩🇴 República Dominicana",
       "categoria_codigo": "RD",
       "categoria_orden": 10,
       "logo": "https://tvabierta.net/cielotv.png",
-      "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
+      "url": "https://tvabierta.net/hls/cielotv.m3u8",
       "tvg_id": "",
       "slug": "cielo-tv"
     },
